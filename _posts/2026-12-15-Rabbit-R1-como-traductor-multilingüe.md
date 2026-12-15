@@ -64,6 +64,6 @@ No sustituyas a un intérprete profesional en situaciones médicas, legales, de 
 ## 🟠 Fuentes oficiales y referencias
 
 - [Traducción del r1](https://www.rabbit.tech/support/article/rabbit-language-translation)
-- [Cámara](https://dlam.rabbit.tech/support/article/r1-rabbit-eye-camera)
+- [Cámara](https://www.rabbit.tech/support/article/r1-rabbit-eye-camera)
 - [Ajustes de idioma](https://www.rabbit.tech/support/article/rabbit-r1-settings)
 - [Privacidad](https://www.rabbit.tech/privacy-policy)

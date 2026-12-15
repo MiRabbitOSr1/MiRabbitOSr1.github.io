@@ -59,7 +59,7 @@ Este hito documenta una línea de investigación multiplataforma, no una guía a
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Artículo original del 19 de febrero](https://hole.rabbit.tech/blog/first-look-at-rabbits-Android-agent)
+- [Artículo original del 19 de febrero](https://www.rabbit.tech/blog/first-look-at-rabbits-Android-agent)
 - [Historial](https://www.rabbit.tech/updates)
 - [Lanzamiento de OS3](https://www.rabbit.tech/newsroom/rabbitos-3-launch)
 - [Rabbit Agent actual](https://www.rabbit.tech/support/article/rabbit-agent)

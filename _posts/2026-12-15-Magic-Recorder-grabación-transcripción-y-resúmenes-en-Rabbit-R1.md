@@ -70,7 +70,7 @@ Si falta la transcripción, comprueba sincronización y estado de procesamiento;
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Magic Recorder](https://dlam.rabbit.tech/support/article/rabbit-r1-voice-recorder)
+- [Magic Recorder](https://www.rabbit.tech/support/article/rabbit-r1-voice-recorder)
 - [Guía de usuario](https://www.rabbit.tech/r1-user-guide)
-- [Exportar datos](https://dlam.rabbit.tech/support/article/delete-rabbit-data)
+- [Exportar datos](https://www.rabbit.tech/support/article/delete-rabbit-data)
 - [Privacidad](https://www.rabbit.tech/privacy-policy)

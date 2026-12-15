@@ -51,5 +51,5 @@ Este artículo reconstruye la OTA del 16 de mayo; no hemos probado el firmware d
 
 - [Notas oficiales del 16 de mayo](https://forum.rabbitcommunity.tech/t/r1-rabbitos-release-notes-2025-archive/15645)
 - [Memoria actual](https://www.rabbit.tech/support/article/use-rabbit-memory)
-- [Retro Mode](https://hole.rabbit.tech/support/article/rabbit-r1-retro-mode)
+- [Retro Mode](https://www.rabbit.tech/support/article/rabbit-r1-retro-mode)
 - [Privacidad](https://www.rabbit.tech/privacy-policy)

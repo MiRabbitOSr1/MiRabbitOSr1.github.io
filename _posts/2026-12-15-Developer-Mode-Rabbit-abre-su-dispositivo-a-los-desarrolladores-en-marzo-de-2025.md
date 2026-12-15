@@ -46,8 +46,8 @@ Este artículo documenta el anuncio histórico; no hemos realizado un desbloqueo
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Anuncio de apertura a desarrolladores](https://hole.rabbit.tech/blog/making-r1-more-accessible-to-the-developer-community)
+- [Anuncio de apertura a desarrolladores](https://www.rabbit.tech/blog/making-r1-more-accessible-to-the-developer-community)
 - [Notas de marzo](https://forum.rabbitcommunity.tech/t/r1-rabbitos-release-notes-2025-archive/15645)
-- [Developer Mode actual](https://dlam.rabbit.tech/support/article/unlock-bootloader-rabbit-r1)
+- [Developer Mode actual](https://www.rabbit.tech/support/article/unlock-bootloader-rabbit-r1)
 - [Herramienta de restauración](https://rabbit-hmi-oss.github.io/flashing/)
 - [Repositorios oficiales](https://github.com/rabbit-hmi-oss/)

@@ -64,7 +64,7 @@ No hemos desbloqueado ni flasheado un r1 durante esta revisión. La secuencia de
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Developer Mode](https://dlam.rabbit.tech/support/article/unlock-bootloader-rabbit-r1)
+- [Developer Mode](https://www.rabbit.tech/support/article/unlock-bootloader-rabbit-r1)
 - [Anuncio para desarrolladores](https://www.rabbit.tech/blog/making-r1-more-accessible-to-the-developer-community)
 - [Flash Tool](https://rabbit-hmi-oss.github.io/flashing/)
 - [Firmware oficial](https://github.com/rabbit-hmi-oss/firmware/releases)

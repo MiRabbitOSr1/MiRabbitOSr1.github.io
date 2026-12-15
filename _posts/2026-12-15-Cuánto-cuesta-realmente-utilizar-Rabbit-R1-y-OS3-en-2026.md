@@ -58,8 +58,8 @@ No hemos medido el rendimiento económico de cada plan ni la equivalencia entre 
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Precio y stock del r1](https://hole.rabbit.tech/rabbit-r1)
-- [Planes y créditos](https://dlam.rabbit.tech/support/article/os3-pricing)
+- [Precio y stock del r1](https://www.rabbit.tech/rabbit-r1)
+- [Planes y créditos](https://www.rabbit.tech/support/article/os3-pricing)
 - [BYOK](https://www.rabbit.tech/support/article/dlam-byok)
 - [Retro Mode](https://www.rabbit.tech/support/article/rabbit-r1-retro-mode)
 - [Facturación](https://www.rabbit.tech/pricing)

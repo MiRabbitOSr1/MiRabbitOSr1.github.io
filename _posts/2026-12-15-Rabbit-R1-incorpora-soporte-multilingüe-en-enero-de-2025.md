@@ -50,5 +50,5 @@ No hemos probado todos los idiomas ni realizado una comparación acústica del f
 
 - [Comunicado de soporte multilingüe](https://www.rabbit.tech/newsroom/multi-language-support)
 - [Índice oficial de comunicados](https://www.rabbit.tech/newsroom)
-- [Guía actual de idiomas](https://hole.rabbit.tech/support/article/rabbit-r1-languages)
+- [Guía actual de idiomas](https://www.rabbit.tech/support/article/rabbit-r1-languages)
 - [Modo traductor](https://www.rabbit.tech/support/article/rabbit-language-translation)

@@ -67,10 +67,10 @@ No se ha comprobado el funcionamiento de los avisos con todas las combinaciones 
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Alarmas](https://dlam.rabbit.tech/support/article/rabbit-alarms)
-- [Temporizadores](https://dlam.rabbit.tech/support/article/rabbit-smart-timers)
-- [Recordatorios](https://dlam.rabbit.tech/support/article/rabbit-reminders)
-- [Notas](https://dlam.rabbit.tech/support/article/rabbit-r1-take-notes)
+- [Alarmas](https://www.rabbit.tech/support/article/rabbit-alarms)
+- [Temporizadores](https://www.rabbit.tech/support/article/rabbit-smart-timers)
+- [Recordatorios](https://www.rabbit.tech/support/article/rabbit-reminders)
+- [Notas](https://www.rabbit.tech/support/article/rabbit-r1-take-notes)
 - [Ajustes](https://www.rabbit.tech/support/article/rabbit-r1-settings)
 - [Funciones admitidas](https://www.rabbit.tech/support/article/rabbit-r1-features)
-- [Exportar datos](https://dlam.rabbit.tech/support/article/delete-rabbit-data)
+- [Exportar datos](https://www.rabbit.tech/support/article/delete-rabbit-data)

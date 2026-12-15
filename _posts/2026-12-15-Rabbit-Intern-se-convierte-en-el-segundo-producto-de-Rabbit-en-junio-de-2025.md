@@ -47,8 +47,8 @@ No contrates un paquete a partir de capturas, anuncios o páginas antiguas. Util
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Comunicado de lanzamiento y precios](https://hole.rabbit.tech/newsroom/rabbit-intern-launch)
+- [Comunicado de lanzamiento y precios](https://www.rabbit.tech/newsroom/rabbit-intern-launch)
 - [Condiciones de pago de junio de 2025](https://www.rabbit.tech/payment-terms)
 - [Promoción de octubre](https://forum.rabbitcommunity.tech/t/unlimited-creations-unlimited-power/15539)
-- [Situación de Intern en OS3](https://dlam.rabbit.tech/support/article/rabbitos-3)
+- [Situación de Intern en OS3](https://www.rabbit.tech/support/article/rabbitos-3)
 - [Precios actuales](https://www.rabbit.tech/pricing)

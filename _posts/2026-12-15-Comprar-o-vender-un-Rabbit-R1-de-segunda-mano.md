@@ -56,9 +56,9 @@ No hemos probado unidades usadas ni verificado anuncios concretos. Esta guía in
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Guía oficial de compraventa](https://dlam.rabbit.tech/support/article/buy-sell-used-rabbit-r1)
+- [Guía oficial de compraventa](https://www.rabbit.tech/support/article/buy-sell-used-rabbit-r1)
 - [Garantía comercial y devoluciones](https://www.rabbit.tech/warranty-and-return)
-- [Canales autorizados](https://dlam.rabbit.tech/support/article/which-countries-does-rabbit-r1-ship-to)
-- [Restablecimiento](https://dlam.rabbit.tech/support/article/factory-reset-rabbit-r1)
+- [Canales autorizados](https://www.rabbit.tech/support/article/which-countries-does-rabbit-r1-ship-to)
+- [Restablecimiento](https://www.rabbit.tech/support/article/factory-reset-rabbit-r1)
 - [CEC España: garantías](https://portal-cec.consumo.gob.es/es/informacion-general/temas-de-consumo/garantias)
 - [Código Civil](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)

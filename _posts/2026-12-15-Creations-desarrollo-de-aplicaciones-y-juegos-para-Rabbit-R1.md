@@ -89,7 +89,7 @@ Comprueba instalación mediante QR, carga, entrada táctil, dimensiones, ausenci
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Guía de Creations](https://dlam.rabbit.tech/support/article/how-to-use-r1-creations)
+- [Guía de Creations](https://www.rabbit.tech/support/article/how-to-use-r1-creations)
 - [SDK oficial](https://github.com/rabbit-hmi-oss/creations-sdk)
 - [Galería](https://www.rabbit.tech/creations)
 - [Rabbit Agent](https://www.rabbit.tech/support/article/rabbit-agent)

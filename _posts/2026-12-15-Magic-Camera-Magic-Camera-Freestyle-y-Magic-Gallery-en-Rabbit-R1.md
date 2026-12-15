@@ -73,7 +73,7 @@ No hemos probado la cámara ni medido su latencia físicamente en esta revisión
 ## 🟠 Fuentes oficiales y referencias
 
 - [Magic Camera y Freestyle](https://www.rabbit.tech/support/article/rabbit-r1-magic-camera)
-- [Magic Gallery](https://dlam.rabbit.tech/support/article/rabbit-magic-gallery)
-- [Cámara Rabbit Eye](https://dlam.rabbit.tech/support/article/r1-rabbit-eye-camera)
+- [Magic Gallery](https://www.rabbit.tech/support/article/rabbit-magic-gallery)
+- [Cámara Rabbit Eye](https://www.rabbit.tech/support/article/r1-rabbit-eye-camera)
 - [Ajustes](https://www.rabbit.tech/support/article/rabbit-r1-settings)
 - [Privacidad](https://www.rabbit.tech/privacy-policy)

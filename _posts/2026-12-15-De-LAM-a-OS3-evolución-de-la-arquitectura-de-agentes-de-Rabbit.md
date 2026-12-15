@@ -75,7 +75,7 @@ Para evaluar cada generación, conviene medir qué acciones se completan, con qu
 
 - [Historial oficial de hitos](https://www.rabbit.tech/updates)
 - [Preguntas sobre LAM en 2024](https://www.rabbit.tech/newsroom/r1-lam-updates)
-- [Lanzamiento de OS3](https://dlam.rabbit.tech/newsroom/rabbitos-3-launch)
+- [Lanzamiento de OS3](https://www.rabbit.tech/newsroom/rabbitos-3-launch)
 - [Arquitectura vigente](https://www.rabbit.tech/support/article/rabbitos-3)
 - [Actualización de octubre](https://forum.rabbitcommunity.tech/t/os3-just-levelled-up/15955)
 - [Planes de noviembre](https://forum.rabbitcommunity.tech/t/os3-your-way-our-latest-update/15966)

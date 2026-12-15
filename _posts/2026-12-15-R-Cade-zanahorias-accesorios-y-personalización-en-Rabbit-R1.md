@@ -42,7 +42,7 @@ No hemos probado la mecánica ni medido las tasas de obtención de zanahorias o 
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Guía oficial de R-Cade](https://hole.rabbit.tech/support/article/rabbit-r-cade-game)
+- [Guía oficial de R-Cade](https://www.rabbit.tech/support/article/rabbit-r-cade-game)
 - [Guía del r1](https://www.rabbit.tech/r1-user-guide)
 - [Fun Mode](https://forum.rabbitcommunity.tech/t/os3-update-21st-october-introducing-fun-mode/15958)
 - [Notas de versiones](https://forum.rabbitcommunity.tech/t/rabbitos-release-notes/40)

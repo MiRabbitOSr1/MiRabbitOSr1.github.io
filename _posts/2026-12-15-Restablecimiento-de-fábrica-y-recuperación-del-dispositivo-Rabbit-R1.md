@@ -60,9 +60,9 @@ No hemos borrado ni restaurado físicamente un dispositivo.
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Factory reset](https://dlam.rabbit.tech/support/article/factory-reset-rabbit-r1)
-- [Desvinculación](https://dlam.rabbit.tech/support/article/link-unlink-r1)
-- [Código local](https://hole.rabbit.tech/support/article/rabbit-r1-passcode)
+- [Factory reset](https://www.rabbit.tech/support/article/factory-reset-rabbit-r1)
+- [Desvinculación](https://www.rabbit.tech/support/article/link-unlink-r1)
+- [Código local](https://www.rabbit.tech/support/article/rabbit-r1-passcode)
 - [Configuración inicial](https://www.rabbit.tech/support/article/set-up-rabbit-r1)
 - [Exportación](https://www.rabbit.tech/support/article/delete-rabbit-data)
 - [Herramienta oficial de restauración](https://rabbit-hmi-oss.github.io/flashing/)

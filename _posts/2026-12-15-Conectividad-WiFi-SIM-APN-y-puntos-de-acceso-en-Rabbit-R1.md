@@ -60,10 +60,10 @@ No hemos probado operadores españoles, APN personalizados ni portales cautivos 
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Wi-Fi](https://dlam.rabbit.tech/support/article/connect-rabbit-r1-wifi)
-- [Resolución de fallos Wi-Fi](https://hole.rabbit.tech/support/article/rabbit-fix-wifi)
+- [Wi-Fi](https://www.rabbit.tech/support/article/connect-rabbit-r1-wifi)
+- [Resolución de fallos Wi-Fi](https://www.rabbit.tech/support/article/rabbit-fix-wifi)
 - [SIM y PIN](https://www.rabbit.tech/support/article/rabbit-r1-sim-card)
 - [Operadores compatibles](https://www.rabbit.tech/support/article/rabbit-working-sim-cards)
 - [Problemas de datos móviles](https://www.rabbit.tech/support/article/rabbit-fix-mobile-data)
-- [Hotspot](https://hole.rabbit.tech/support/article/rabbit-internet-hotspot)
+- [Hotspot](https://www.rabbit.tech/support/article/rabbit-internet-hotspot)
 - [OTA](https://www.rabbit.tech/support/article/rabbit-r1-software-updates)

@@ -59,8 +59,8 @@ No hemos activado una cuenta ni un dispositivo real durante la revisión.
 ## 🟠 Fuentes oficiales y referencias
 
 - [Configuración inicial](https://www.rabbit.tech/support/article/set-up-rabbit-r1)
-- [Activación QR](https://dlam.rabbit.tech/support/article/rabbit-r1-qr-activation)
-- [Inicio de sesión](https://dlam.rabbit.tech/support/article/fix-os3-login-issues)
-- [Crear cuenta](https://hole.rabbit.tech/support/article/create-os3-account)
-- [Vinculación](https://dlam.rabbit.tech/support/article/link-unlink-r1)
+- [Activación QR](https://www.rabbit.tech/support/article/rabbit-r1-qr-activation)
+- [Inicio de sesión](https://www.rabbit.tech/support/article/fix-os3-login-issues)
+- [Crear cuenta](https://www.rabbit.tech/support/article/create-os3-account)
+- [Vinculación](https://www.rabbit.tech/support/article/link-unlink-r1)
 - [OTA](https://www.rabbit.tech/support/article/rabbit-r1-software-updates)

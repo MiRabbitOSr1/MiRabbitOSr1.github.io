@@ -64,7 +64,7 @@ Esta integración no está destinada a ejecutar agentes sin supervisión en prod
 
 ## 🟠 Fuentes oficiales y documentación técnica
 
-- [Rabbit: agentes externos en r1](https://dlam.rabbit.tech/support/article/agents-on-rabbit-r1)
+- [Rabbit: agentes externos en r1](https://www.rabbit.tech/support/article/agents-on-rabbit-r1)
 - [Rabbit: configuración de nodos](https://www.rabbit.tech/support/article/rabbit-agent)
 - [Claude Code](https://code.claude.com/docs/)
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent)

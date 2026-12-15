@@ -56,7 +56,7 @@ Este artículo reconstruye el anuncio, no demuestra que los shortcuts histórico
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Artículo original del 27 de febrero](https://dlam.rabbit.tech/blog/introducing-dlam-shortcuts)
+- [Artículo original del 27 de febrero](https://www.rabbit.tech/blog/introducing-dlam-shortcuts)
 - [Notas del 20 de febrero](https://forum.rabbitcommunity.tech/t/rabbitos-release-notes/40)
 - [Teach Mode](https://www.rabbit.tech/newsroom/teach-mode-beta)
 - [OS3 actual](https://www.rabbit.tech/support/article/rabbitos-3)

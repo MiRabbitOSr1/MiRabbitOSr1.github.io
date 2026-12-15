@@ -51,8 +51,8 @@ No hemos probado la versión histórica ni comprobado su disponibilidad como ser
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Anuncio de enero](https://dlam.rabbit.tech/blog/first-major-update-of-2026-dlam-openclaw-and-a-surprise)
+- [Anuncio de enero](https://www.rabbit.tech/blog/first-major-update-of-2026-dlam-openclaw-and-a-surprise)
 - [Guía histórica DLAM](https://www.rabbit.tech/blog/get-started-using-dlam-on-r1)
 - [Guía histórica OpenClaw](https://www.rabbit.tech/blog/connect-your-r1-to-openclaw)
 - [BYOK actual](https://www.rabbit.tech/support/article/dlam-byok)
-- [Agentes externos actuales](https://dlam.rabbit.tech/support/article/agents-on-rabbit-r1)
+- [Agentes externos actuales](https://www.rabbit.tech/support/article/agents-on-rabbit-r1)

@@ -67,7 +67,7 @@ Si tu objetivo es dejar de usar Rabbit, verifica la copia antes de ejecutar cual
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Guía oficial de exportación](https://hole.rabbit.tech/support/article/delete-rabbit-data)
+- [Guía oficial de exportación](https://www.rabbit.tech/support/article/delete-rabbit-data)
 - [Política de privacidad (secciones 3.9 y 12)](https://www.rabbit.tech/privacy-policy)
 - [Guía OS3](https://www.rabbit.tech/support/article/what-is-os3)
 - [Contacto](https://www.rabbit.tech/contact-us)

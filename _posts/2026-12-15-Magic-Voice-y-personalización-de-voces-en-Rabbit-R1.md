@@ -57,7 +57,7 @@ No se han realizado pruebas de inteligibilidad en el hardware durante la revisi�
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Magic Voice](https://dlam.rabbit.tech/support/article/rabbit-custom-voice)
+- [Magic Voice](https://www.rabbit.tech/support/article/rabbit-custom-voice)
 - [Configuración inicial](https://www.rabbit.tech/support/article/set-up-rabbit-r1)
 - [Ajustes de idioma y sonido](https://www.rabbit.tech/support/article/rabbit-r1-settings)
 - [Historial de actualizaciones](https://www.rabbit.tech/updates)

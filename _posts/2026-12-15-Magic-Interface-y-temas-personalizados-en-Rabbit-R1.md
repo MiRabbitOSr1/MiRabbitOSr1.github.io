@@ -73,7 +73,7 @@ No se ha medido el rendimiento físico. Esta función no debe utilizarse como in
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Magic Interface](https://hole.rabbit.tech/support/article/gen-ui-rabbit-r1)
+- [Magic Interface](https://www.rabbit.tech/support/article/gen-ui-rabbit-r1)
 - [Ajustes del r1](https://www.rabbit.tech/support/article/rabbit-r1-settings)
-- [Controles y pantalla](https://dlam.rabbit.tech/support/article/use-rabbit-r1)
+- [Controles y pantalla](https://www.rabbit.tech/support/article/use-rabbit-r1)
 - [Guía del dispositivo](https://www.rabbit.tech/r1-user-guide)

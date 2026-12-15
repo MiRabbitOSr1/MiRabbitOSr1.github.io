@@ -54,7 +54,7 @@ A 15 de diciembre de 2026 seguimos clasificando Cyberdeck como proyecto anunciad
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Anuncio original del 29 de enero](https://hole.rabbit.tech/blog/first-major-update-of-2026-dlam-openclaw-and-a-surprise)
+- [Anuncio original del 29 de enero](https://www.rabbit.tech/blog/first-major-update-of-2026-dlam-openclaw-and-a-surprise)
 - [Anuncio de OS3 del 22 de septiembre](https://www.rabbit.tech/newsroom/rabbitos-3-launch)
 - [Historial](https://www.rabbit.tech/updates)
 - [Foro oficial](https://forum.rabbitcommunity.tech/)

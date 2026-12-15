@@ -50,7 +50,7 @@ No hemos participado en las evaluaciones de los jurados ni realizado pruebas erg
 
 - [Anuncio iF del fabricante](https://www.rabbit.tech/newsroom/if-design-award-2025)
 - [Ficha iF Design](https://ifdesign.com/es/winner-ranking/project/rabbit-r1/714111)
-- [Anuncio Red Dot del fabricante](https://dlam.rabbit.tech/newsroom/best-of-best-red-dot-award-2025)
+- [Anuncio Red Dot del fabricante](https://www.rabbit.tech/newsroom/best-of-best-red-dot-award-2025)
 - [Ficha Red Dot 1](https://www.red-dot.org/project/rabbit-r1-82829)
 - [Ficha Red Dot 2](https://www.red-dot.org/project/rabbit-r1-82196)
 - [Índice de comunicados](https://www.rabbit.tech/newsroom)

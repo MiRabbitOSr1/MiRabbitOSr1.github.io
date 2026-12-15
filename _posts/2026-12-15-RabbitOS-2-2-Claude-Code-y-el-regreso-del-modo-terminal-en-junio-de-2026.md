@@ -49,5 +49,5 @@ La integración actual de terceros está documentada en una guía común para Cl
 - [Historial con fecha del 18](https://www.rabbit.tech/updates)
 - [Notas del despliegue](https://forum.rabbitcommunity.tech/t/rabbitos-release-notes/40)
 - [Hilo específico del 20](https://forum.rabbitcommunity.tech/t/rabbitos-2-2-is-here-with-full-claude-code-on-r1/15835)
-- [Integración actual](https://dlam.rabbit.tech/support/article/agents-on-rabbit-r1)
+- [Integración actual](https://www.rabbit.tech/support/article/agents-on-rabbit-r1)
 - [Claude Code](https://code.claude.com/docs/)

@@ -50,5 +50,5 @@ No hemos ejecutado la versión original de Intern ni medido su rendimiento.
 
 - [Anuncio original del 2 de abril](https://forum.rabbitcommunity.tech/t/introducing-rabbitos-intern/14946)
 - [Historial](https://www.rabbit.tech/updates)
-- [Lanzamiento comercial](https://hole.rabbit.tech/newsroom/rabbit-intern-launch)
-- [Situación actual](https://dlam.rabbit.tech/support/article/rabbitos-3)
+- [Lanzamiento comercial](https://www.rabbit.tech/newsroom/rabbit-intern-launch)
+- [Situación actual](https://www.rabbit.tech/support/article/rabbitos-3)

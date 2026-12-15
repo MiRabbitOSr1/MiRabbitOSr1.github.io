@@ -50,6 +50,6 @@ No hemos probado Hermes, OpenClaw V4 ni el firmware 2.3 en un r1 físico.
 
 - [Hito oficial de julio](https://www.rabbit.tech/updates)
 - [Notas del 10 y 22 de julio](https://forum.rabbitcommunity.tech/t/rabbitos-release-notes/40)
-- [Agentes actuales](https://dlam.rabbit.tech/support/article/agents-on-rabbit-r1)
+- [Agentes actuales](https://www.rabbit.tech/support/article/agents-on-rabbit-r1)
 - [BYOK actual](https://www.rabbit.tech/support/article/dlam-byok)
 - [Lanzamiento de OS3](https://www.rabbit.tech/newsroom/rabbitos-3-launch)

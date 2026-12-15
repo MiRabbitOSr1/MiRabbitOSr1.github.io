@@ -56,5 +56,5 @@ Para trabajar hoy con Creations, consulta la guía actual y el SDK. Antes de pub
 - [Lanzamiento de OS2](https://forum.rabbitcommunity.tech/t/rabbitos-2-is-here/15449)
 - [Cambio de modelo](https://forum.rabbitcommunity.tech/t/creations-intern-now-powered-by-claude-sonnet-4-5/15510)
 - [Oferta de octubre](https://forum.rabbitcommunity.tech/t/unlimited-creations-unlimited-power/15539)
-- [Guía actual](https://dlam.rabbit.tech/support/article/how-to-use-r1-creations)
+- [Guía actual](https://www.rabbit.tech/support/article/how-to-use-r1-creations)
 - [SDK](https://github.com/rabbit-hmi-oss/creations-sdk)

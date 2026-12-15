@@ -48,7 +48,7 @@ No hemos generado voces con un r1 ni comprobado individualmente los 32 idiomas a
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Comunicado de Rabbit y ElevenLabs](https://hole.rabbit.tech/newsroom/elevenlabs-magic-voice)
+- [Comunicado de Rabbit y ElevenLabs](https://www.rabbit.tech/newsroom/elevenlabs-magic-voice)
 - [Fecha en el índice oficial](https://www.rabbit.tech/newsroom)
-- [Guía actual de Magic Voice](https://dlam.rabbit.tech/support/article/rabbit-custom-voice)
+- [Guía actual de Magic Voice](https://www.rabbit.tech/support/article/rabbit-custom-voice)
 - [Ajustes del r1](https://www.rabbit.tech/support/article/rabbit-r1-settings)

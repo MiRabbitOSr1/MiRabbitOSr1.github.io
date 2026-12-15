@@ -62,8 +62,8 @@ No hemos realizado mediciones físicas de capacidad, temperatura ni autonomía.
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Autonomía oficial](https://dlam.rabbit.tech/support/article/rabbit-r1-battery-life)
-- [Instrucciones de carga](https://hole.rabbit.tech/support/article/charge-rabbit-r1-battery)
-- [Magic Recorder](https://dlam.rabbit.tech/support/article/rabbit-r1-voice-recorder)
+- [Autonomía oficial](https://www.rabbit.tech/support/article/rabbit-r1-battery-life)
+- [Instrucciones de carga](https://www.rabbit.tech/support/article/charge-rabbit-r1-battery)
+- [Magic Recorder](https://www.rabbit.tech/support/article/rabbit-r1-voice-recorder)
 - [Ajustes](https://www.rabbit.tech/support/article/rabbit-r1-settings)
 - [Garantía](https://www.rabbit.tech/warranty-and-return)

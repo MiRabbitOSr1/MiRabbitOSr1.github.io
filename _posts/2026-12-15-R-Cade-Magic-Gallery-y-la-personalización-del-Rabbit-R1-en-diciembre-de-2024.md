@@ -52,5 +52,5 @@ No se han reproducido las funciones con el firmware original de diciembre de 202
 - [Archivo de versiones de 2024](https://forum.rabbitcommunity.tech/t/r1-rabbitos-release-notes-2024-archive/14639)
 - [Anuncio de R-Cade](https://forum.rabbitcommunity.tech/t/its-official-r-cade-has-landed-on-r1/14504)
 - [Archivo de versiones de 2025](https://forum.rabbitcommunity.tech/t/r1-rabbitos-release-notes-2025-archive/15645)
-- [R-Cade actual](https://hole.rabbit.tech/support/article/rabbit-r-cade-game)
-- [Magic Gallery actual](https://dlam.rabbit.tech/support/article/rabbit-magic-gallery)
+- [R-Cade actual](https://www.rabbit.tech/support/article/rabbit-r-cade-game)
+- [Magic Gallery actual](https://www.rabbit.tech/support/article/rabbit-magic-gallery)

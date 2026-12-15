@@ -45,7 +45,7 @@ No debe confundirse el rediseño de 2025 con la plataforma multidispositivo de 2
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Comunicado de rabbitOS 2](https://dlam.rabbit.tech/newsroom/rabbitos-2-launch)
+- [Comunicado de rabbitOS 2](https://www.rabbit.tech/newsroom/rabbitos-2-launch)
 - [Anuncio y comentarios del foro](https://forum.rabbitcommunity.tech/t/rabbitos-2-is-here/15449)
 - [Notas de versiones](https://forum.rabbitcommunity.tech/t/r1-rabbitos-release-notes-2025-archive/15645)
 - [Lanzamiento de OS3](https://www.rabbit.tech/newsroom/rabbitos-3-launch)

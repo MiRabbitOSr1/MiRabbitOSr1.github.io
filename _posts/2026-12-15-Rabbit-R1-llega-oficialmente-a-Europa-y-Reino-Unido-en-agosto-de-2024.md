@@ -45,7 +45,7 @@ Este artículo reconstruye una noticia histórica; no confirma ventas, envíos n
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Comunicado del 13 de agosto de 2024](https://hole.rabbit.tech/newsroom/eu-sales-expansion)
+- [Comunicado del 13 de agosto de 2024](https://www.rabbit.tech/newsroom/eu-sales-expansion)
 - [Anuncio en el foro](https://forum.rabbitcommunity.tech/t/r1-eu-sales-expansion/13413)
 - [R1 en España](https://forum.rabbitcommunity.tech/t/r1-en-espana/9110)
 - [Disponibilidad actual](https://www.rabbit.tech/support/article/which-countries-does-rabbit-r1-ship-to)

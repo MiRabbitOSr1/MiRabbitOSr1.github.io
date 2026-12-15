@@ -57,5 +57,5 @@ No hemos comprobado la calidad de transcripción del firmware histórico.
 
 - [Anuncio original del 25 de marzo](https://forum.rabbitcommunity.tech/t/introducing-the-all-new-magic-recorder/15743)
 - [Notas de rabbitOS 2.1](https://forum.rabbitcommunity.tech/t/rabbitos-2-1-has-arrived/15753)
-- [Manual actual de Recorder](https://dlam.rabbit.tech/support/article/rabbit-r1-voice-recorder)
+- [Manual actual de Recorder](https://www.rabbit.tech/support/article/rabbit-r1-voice-recorder)
 - [Privacidad](https://www.rabbit.tech/privacy-policy)

@@ -64,8 +64,8 @@ No hemos medido calidad sonora, latencia ni compatibilidad de accesorios especí
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Conectar dispositivos Bluetooth](https://hole.rabbit.tech/support/article/rabbit-r1-headphones-and-speakers)
-- [Resolución de problemas Bluetooth](https://dlam.rabbit.tech/support/article/fix-bluetooth-rabbit)
+- [Conectar dispositivos Bluetooth](https://www.rabbit.tech/support/article/rabbit-r1-headphones-and-speakers)
+- [Resolución de problemas Bluetooth](https://www.rabbit.tech/support/article/fix-bluetooth-rabbit)
 - [Ajustes](https://www.rabbit.tech/support/article/rabbit-r1-settings)
 - [Guía del r1](https://www.rabbit.tech/r1-user-guide)
 - [Spotify](https://www.rabbit.tech/support/article/rabbit-r1-spotify)

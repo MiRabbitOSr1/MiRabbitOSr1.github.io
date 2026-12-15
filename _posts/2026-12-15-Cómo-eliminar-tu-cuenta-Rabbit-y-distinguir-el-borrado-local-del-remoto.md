@@ -64,6 +64,6 @@ No hemos ejecutado ninguna eliminación real durante esta revisión.
 
 - [Exportación y eliminación de cuenta](https://www.rabbit.tech/support/article/delete-rabbit-data)
 - [Restablecimiento de fábrica](https://www.rabbit.tech/support/article/factory-reset-rabbit-r1)
-- [Vinculación y desvinculación](https://dlam.rabbit.tech/support/article/link-unlink-r1)
+- [Vinculación y desvinculación](https://www.rabbit.tech/support/article/link-unlink-r1)
 - [Política de privacidad](https://www.rabbit.tech/privacy-policy)
 - [RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj)

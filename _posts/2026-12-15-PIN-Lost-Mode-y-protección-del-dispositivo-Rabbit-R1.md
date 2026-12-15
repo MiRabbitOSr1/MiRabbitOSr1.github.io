@@ -59,8 +59,8 @@ No hemos activado Lost Mode ni cambiado el PIN de un dispositivo real durante es
 
 ## 🟠 Fuentes oficiales y referencias
 
-- [Gestión del código](https://hole.rabbit.tech/support/article/rabbit-r1-passcode)
-- [Lost Mode](https://dlam.rabbit.tech/support/article/rabbit-r1-lost-mode)
-- [Desvincular r1](https://dlam.rabbit.tech/support/article/link-unlink-r1)
+- [Gestión del código](https://www.rabbit.tech/support/article/rabbit-r1-passcode)
+- [Lost Mode](https://www.rabbit.tech/support/article/rabbit-r1-lost-mode)
+- [Desvincular r1](https://www.rabbit.tech/support/article/link-unlink-r1)
 - [Restablecer r1](https://www.rabbit.tech/support/article/factory-reset-rabbit-r1)
 - [SIM y PIN](https://www.rabbit.tech/support/article/rabbit-r1-sim-card)
