@@ -15,12 +15,24 @@ jobs:
         with:
           ruby-version: '3.1'
           bundler-cache: true
+      - name: Prepare isolated build configuration
+        run: |
+          cat > "$RUNNER_TEMP/editorial-qa.yml" <<'YAML'
+          exclude:
+            - Gemfile
+            - Gemfile.lock
+            - node_modules
+            - update_boostrap.sh
+            - vendor
+            - editorial-urls.txt
+            - editorial-link-report.json
+          YAML
       - name: Build without deployment
-        run: bundle exec jekyll build --destination _site
+        run: bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/editorial-qa.yml" --destination _site
       - name: Verify the 93 posts and rendered destinations
         run: |
           bundle exec ruby -rjekyll -e '
-            site = Jekyll::Site.new(Jekyll.configuration({"source"=>Dir.pwd, "destination"=>File.join(Dir.pwd,"_site")}))
+            site = Jekyll::Site.new(Jekyll.configuration({"config"=>"_config.yml,#{ENV.fetch(\"RUNNER_TEMP\")}/editorial-qa.yml", "source"=>Dir.pwd, "destination"=>File.join(Dir.pwd,"_site")}))
             site.read
             docs = site.posts.docs
             abort "Expected 93 posts, got #{docs.size}" unless docs.size == 93
