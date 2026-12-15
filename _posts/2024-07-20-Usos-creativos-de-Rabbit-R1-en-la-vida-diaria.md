@@ -2,22 +2,34 @@
 tags: ["Aplicaciones y Usos"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-El Rabbit R1 es un dispositivo impulsado por inteligencia artificial diseñado para simplificar y automatizar las tareas diarias de los usuarios. Su tamaño compacto permite que se ajuste perfectamente en la mano, lo que lo hace extremadamente portátil y fácil de usar en cualquier momento y lugar. A continuación, se presentan algunos ejemplos de cómo los usuarios pueden integrar el Rabbit R1 en su rutina diaria:
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
 
-- **Gestión de Tareas**: El Rabbit R1 puede ayudar a los usuarios a gestionar sus tareas diarias de manera eficiente. Con comandos de voz simples, los usuarios pueden crear, actualizar y eliminar tareas en su lista de pendientes. Además, el dispositivo puede enviar recordatorios y notificaciones para asegurarse de que ninguna tarea importante sea olvidada.
+La creatividad con el r1 no se limita a hacer preguntas. Estas propuestas son puntos de partida; comprueba el resultado y adapta las peticiones a tu configuración.
 
-- **Búsqueda de Información**: El Rabbit R1 es una herramienta poderosa para la búsqueda de información. Los usuarios pueden hacer preguntas sobre cualquier tema y recibir respuestas rápidas y precisas. Esto es especialmente útil para estudiantes, profesionales y cualquier persona que necesite acceso rápido a información confiable.
+## 🟠 Fotografía y diseño
+Abre la cámara y solicita una interpretación visual o un estilo con Magic Camera Freestyle. Por ejemplo: «Convierte esta escena en una ilustración retro de ciencia ficción». Consulta el material en OS3 → Settings → r1 → r1 media. No fotografíes información sensible sin permiso.
 
-- **Control de Dispositivos Inteligentes**: El Rabbit R1 puede integrarse con otros dispositivos inteligentes en el hogar, como luces, termostatos y sistemas de seguridad. Los usuarios pueden controlar estos dispositivos con comandos de voz, lo que facilita la creación de un entorno doméstico automatizado y eficiente.
+## 🟠 Voz e interfaz
+Magic Voice permite personalizar una voz y Magic Interface modificar la apariencia de determinados resultados. Magic Voice se activa desde Settings → r1 en OS3; Magic Interface se configura desde el dispositivo mediante voz o imagen y es experimental. Evita imitar a personas reales sin autorización.
 
-- **Asistencia en la Cocina**: Para aquellos que disfrutan cocinar, el Rabbit R1 puede ser un asistente invaluable. Puede proporcionar recetas, guiar a los usuarios a través de los pasos de preparación y cocinar, y ajustar temporizadores para asegurarse de que los platos se cocinen a la perfección.
+## 🟠 Diario, música e ideas
+Utiliza Magic Recorder para capturar ideas, entrevistas autorizadas y notas. Añade marcadores o fotografías durante una grabación. Pide una estructura de canción o una lista de ideas; no presupongas acceso a Suno, Midjourney o Spotify como en 2024.
 
-- **Organización del Calendario**: El Rabbit R1 puede ayudar a los usuarios a organizar su calendario, programar citas y eventos, y enviar recordatorios para reuniones importantes. Esto es especialmente útil para profesionales ocupados que necesitan mantenerse al día con sus compromisos.
+## 🟠 Creations y herramientas personales
+Pide a OS3 que diseñe una pequeña utilidad para tu r1, como un contador o un juego sencillo. Las creaciones pueden depender de OS3 y su modelo activo. Prueba las funciones con datos ficticios antes de confiarles información personal.
 
-- **Entretenimiento**: El Rabbit R1 también puede ser una fuente de entretenimiento. Los usuarios pueden pedirle que reproduzca música, lea audiolibros, o incluso cuente chistes. Además, puede proporcionar recomendaciones personalizadas basadas en las preferencias del usuario.
+## 🟠 Trabajo creativo con equipos conectados
+Con Rabbit Agent puedes pedir ayuda sobre una carpeta autorizada: «Enumera los archivos de este proyecto y prepara un índice sin modificarlos». Revisa el borrador antes de escribir en disco. La generación de contenido no demuestra que sus afirmaciones sean correctas ni que tengas derechos para publicar material de terceros.
 
-- **Salud y Bienestar**: El Rabbit R1 puede ayudar a los usuarios a mantener un estilo de vida saludable. Puede proporcionar recordatorios para tomar medicamentos, sugerir ejercicios y rutinas de bienestar, y ofrecer consejos de salud basados en las necesidades individuales del usuario.
+## 🟠 Fuentes y referencias
+
+- [Magic Camera](https://www.rabbit.tech/support/article/rabbit-r1-magic-camera)
+- [Magic Voice](https://www.rabbit.tech/support/article/rabbit-custom-voice)
+- [Magic Interface](https://www.rabbit.tech/support/article/gen-ui-rabbit-r1)
+- [Magic Recorder](https://www.rabbit.tech/support/article/rabbit-r1-voice-recorder)
+- [Creations y funciones](https://www.rabbit.tech/support/article/rabbit-r1-features)
+- [Rabbit Agent](https://www.rabbit.tech/support/article/rabbit-agent)

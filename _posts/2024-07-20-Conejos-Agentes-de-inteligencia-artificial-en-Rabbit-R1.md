@@ -2,32 +2,31 @@
 tags: ["Aplicaciones y Usos"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-Los "conejos" o "rabbits" son agentes de inteligencia artificial diseñados para mejorar la experiencia del usuario al interactuar con el dispositivo Rabbit R1. Estos agentes pueden realizar una variedad de tareas, desde consultas simples hasta encargos complejos.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. La firma anterior identifica la versión original.*
 
-#### 🟠 Variedad de Tareas
+En 2024 se hablaba de «conejos» como agentes especializados. Hoy OS3 coordina modelos, herramientas y equipos para resolver peticiones; no todos los agentes tienen las mismas capacidades ni funcionan íntegramente en el r1.
 
-Los conejos pueden llevar a cabo una amplia gama de tareas, incluyendo:
+#### 🟠 ¿Qué elementos intervienen?
+- **OS3:** coordina una petición y su contexto.
+- **Rabbit Agent:** ejecuta trabajo en un equipo conectado, utilizando los recursos autorizados.
+- **DLAM:** permite trabajar con una interfaz gráfica cuando procede.
+- **Skills y aplicaciones conectadas:** añaden procedimientos y acceso a servicios compatibles.
+- **Agentes externos:** Claude Code, Hermes y OpenClaw requieren configuración independiente.
 
-- **Consultas Simples**: Responder a preguntas básicas y proporcionar información rápida y precisa. Por ejemplo, pueden buscar datos en internet, proporcionar definiciones, o resolver problemas matemáticos.
-- **Encargos Complejos**: Realizar tareas más avanzadas como gestionar calendarios, enviar recordatorios, y organizar listas de tareas.
-- **Interacción Natural**: Los conejos están diseñados para entender y responder en lenguaje natural, lo que facilita la comunicación con el dispositivo.
+#### 🟠 Ejemplos específicos de tareas
+- Solicitar un resumen de documentos de una carpeta autorizada.
+- Pedir un borrador de informe a partir de archivos de trabajo.
+- Preparar una revisión de un proyecto sin realizar cambios automáticamente.
 
-#### 🟠 Mejora de la Experiencia del Usuario
+Empieza con tareas de lectura y revisa los resultados antes de autorizar escritura, envíos o compras. Los agentes pueden equivocarse. Para tareas locales, el ordenador debe estar disponible; el r1 no ejecuta por sí solo todos esos procesos.
 
-La integración de estos agentes de IA en Rabbit R1 mejora significativamente la experiencia del usuario al:
+## 🟠 Fuentes oficiales
 
-- **Aumentar la Eficiencia**: Los conejos pueden realizar tareas rápidamente, ahorrando tiempo al usuario.
-- **Proporcionar Asistencia Personalizada**: Adaptarse a las preferencias y necesidades del usuario, ofreciendo respuestas y soluciones personalizadas.
-- **Facilitar la Interacción**: Permitir una comunicación más fluida y natural con el dispositivo, haciendo que sea más fácil y agradable de usar.
-
-#### 🟠 Ejemplos Específicos de Tareas
-
-Algunos ejemplos de tareas que los conejos pueden manejar incluyen:
-
-- **Búsqueda de Información**: Encontrar datos específicos en internet, como el clima, noticias, o información sobre un tema particular.
-- **Gestión de Tareas**: Crear y organizar listas de tareas, establecer recordatorios y alarmas.
-- **Asistencia en la Planificación**: Ayudar a planificar eventos, gestionar calendarios y coordinar horarios.
+- [Qué es OS3](https://www.rabbit.tech/support/article/what-is-os3)
+- [Rabbit Agent](https://www.rabbit.tech/support/article/rabbit-agent)
+- [Aplicaciones conectadas](https://www.rabbit.tech/support/article/os3-connected-apps)
+- [Condiciones de uso](https://www.rabbit.tech/terms-of-use)

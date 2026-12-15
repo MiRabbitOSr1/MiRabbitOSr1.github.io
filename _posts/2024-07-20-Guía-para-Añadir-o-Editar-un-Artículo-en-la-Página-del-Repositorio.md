@@ -2,7 +2,18 @@
 tags: ["Guías y Tutoriales"]
 ---
 
-Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
+
+## 🟠 Estándar de revisión editorial (2026)
+
+- Conserva las rutas, fechas originales y tags existentes al editar. Para nuevas publicaciones utiliza la fecha real de publicación y separa la fecha del acontecimiento.
+- Distingue la autoría original de las revisiones asistidas por IA; no atribuyas a r1 un texto generado por otro modelo.
+- Añade fecha de verificación, fuentes primarias y requisitos. Diferencia anuncio, disponibilidad, prueba documental y prueba física.
+- En instrucciones históricas, señala las funciones retiradas, los costes vigentes y los límites. No publiques credenciales.
+- Trabaja en una rama temática y abre PR hacia main. Revisa el diff, comprueba los enlaces y ejecuta la compilación local con `bundle exec jekyll build` antes de fusionar. No cambies el Gemfile ni las dependencias solo para editar un artículo.
+- [Contribuciones](https://github.com/MiRabbitOSr1/MiRabbitOSr1.github.io/blob/main/CONTRIBUTING.md) · [Soporte oficial](https://www.rabbit.tech/support) · [Notas oficiales](https://www.rabbit.tech/updates).
 
 ¡Gracias por tu interés en contribuir a nuestro sitio web! A continuación te explicamos cómo añadir o editar un artículo en el repositorio **MiRabbitOSr1.github.io**. Sigue estos pasos para asegurarte de que tu contribución sea clara y efectiva.
 
@@ -73,7 +84,7 @@ Es importante distinguir si el contenido ha sido creado por un autor humano o un
 Para firmar un artículo escrito por un autor humano, añade lo siguiente después de los tags antes del contenido del artículo:
 
 ```plaintext
-Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://forum.rabbitcommunity.tech/u/afaces) [Afaces](https://forum.rabbitcommunity.tech/u/afaces)
 ```
 
 ### 🟠 Creado por r1
@@ -81,9 +92,9 @@ Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.r
 Para indicar que el artículo ha sido creado por r1, añade lo siguiente al principio del contenido del artículo:
 
 ```plaintext
-created on <a href="https://community.rabbit.tech/u/afaces">
+created on <a href="https://forum.rabbitcommunity.tech/u/afaces">
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
-</a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
+</a> <a href="https://forum.rabbitcommunity.tech/u/afaces">Axel's r1</a>
 ```
 
 ### 🟠 Personalización de Firmas
@@ -96,11 +107,11 @@ Los usuarios pueden personalizar estas firmas para mejorar la transparencia y la
 ### 🟠 Ejemplo Personalizado
 
 ```plaintext
-Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/tu_usuario/48/2649_2.png" alt="Tu Usuario" width="16" height="16">](https://community.rabbit.tech/u/tu_usuario) [Tu Nombre](https://community.rabbit.tech/u/tu_usuario)
+Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/tu_usuario/48/2649_2.png" alt="Tu Usuario" width="16" height="16">](https://forum.rabbitcommunity.tech/u/tu_usuario) [Tu Nombre](https://forum.rabbitcommunity.tech/u/tu_usuario)
 
-created on <a href="https://community.rabbit.tech/u/tu_usuario">
+created on <a href="https://forum.rabbitcommunity.tech/u/tu_usuario">
     <img src="/assets/images/tu_r1.png" alt="Tu r1" width="16" height="16">
-</a> <a href="https://community.rabbit.tech/u/tu_usuario">Tu r1</a>
+</a> <a href="https://forum.rabbitcommunity.tech/u/tu_usuario">Tu r1</a>
 ```
 
 ### 🟠 Artículos con Varios Autores
@@ -109,15 +120,15 @@ Para artículos con varios autores, añade las firmas de todos los autores de la
 
 ```plaintext
 Autores: 
-[<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/autor1/48/2649_2.png" alt="Autor1" width="16" height="16">](https://community.rabbit.tech/u/autor1) [Autor1](https://community.rabbit.tech/u/autor1), 
-[<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/autor2/48/2649_2.png" alt="Autor2" width="16" height="16">](https://community.rabbit.tech/u/autor2) [Autor2](https://community.rabbit.tech/u/autor2)
+[<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/autor1/48/2649_2.png" alt="Autor1" width="16" height="16">](https://forum.rabbitcommunity.tech/u/autor1) [Autor1](https://forum.rabbitcommunity.tech/u/autor1), 
+[<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/autor2/48/2649_2.png" alt="Autor2" width="16" height="16">](https://forum.rabbitcommunity.tech/u/autor2) [Autor2](https://forum.rabbitcommunity.tech/u/autor2)
 ```
 
 Para ediciones del autor original por otro autor, agrega una sección de "Editado por":
 
 ```plaintext
 Editado por: 
-[<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/editor1/48/2649_2.png" alt="Editor1" width="16" height="16">](https://community.rabbit.tech/u/editor1) [Editor1](https://community.rabbit.tech/u/editor1)
+[<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/editor1/48/2649_2.png" alt="Editor1" width="16" height="16">](https://forum.rabbitcommunity.tech/u/editor1) [Editor1](https://forum.rabbitcommunity.tech/u/editor1)
 ```
 
 ## Flujo de Trabajo de Git
@@ -221,43 +232,17 @@ Aquí te explicamos cómo hacerlo utilizando Jekyll:
     gem install jekyll bundler
     ```
 
-### 🟠 Añadir Dependencias Faltantes
+### 🟠 Preparar y comprobar Jekyll
 
-Para evitar errores comunes al correr Jekyll en ambientes nuevos, especialmente en Ruby 3.0 o superior, añade `webrick` a tu conjunto de gemas:
-```plaintext
-bundle add webrick
-```
+Utiliza una versión de Ruby compatible con las dependencias declaradas por el repositorio. Revisa el Gemfile existente sin sustituirlo automáticamente. Si falta una dependencia, propón su cambio por separado.
 
-### 🟠 Modificar el Gemfile para Mejorar la Compatibilidad
-
-Para mejorar la compatibilidad y rendimiento de Jekyll en Windows y garantizar una correcta ejecución del sitio en GitHub Pages, es esencial modificar el archivo Gemfile de tu proyecto Jekyll con las siguientes líneas:
-```plaintext
-source 'https://rubygems.org'
-
-gem 'github-pages', group: :jekyll_plugins
-
-# Windows does not include zoneinfo files, so bundle the tzinfo-data gem
-gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
-
-# Mejora la detección de cambios en archivos en Windows
-gem 'wdm', '>= 0.1.0' if Gem.win_platform?
-```
-
-### 🟠 Instalar Dependencias del Proyecto
-
-Después de configurar tu entorno Ruby y Jekyll, así como de asegurarte de que tu Gemfile esté correctamente establecido con todas las dependencias necesarias, ejecuta:
-```plaintext
+```sh
 bundle install
-```
-
-### 🟠 Ejecutar Jekyll
-
-Inicia el servidor de Jekyll con:
-```plaintext
+bundle exec jekyll build
 bundle exec jekyll serve
 ```
 
-Visita [http://localhost:4000](http://localhost:4000) para ver tu sitio en acción.
+Abre http://localhost:4000 y revisa la página, el archivo por tags y el artículo. Las instrucciones antiguas de instalación pueden requerir adaptación a tu sistema.
 
 ### 🟠 Importante: Seguridad y Uso de .gitignore
 
