@@ -4,7 +4,7 @@ title: Blog Archivo
 ---
 
 <div style="text-align: center;">
-  <a href="https://community.rabbit.tech/t/r1-en-espana">
+  <a href="https://forum.rabbitcommunity.tech/t/r1-en-espana/9110">
     <img src="/assets/images/rabbit_smart.svg" alt="Archivo" width="128" height="128">
   </a>
 </div>
