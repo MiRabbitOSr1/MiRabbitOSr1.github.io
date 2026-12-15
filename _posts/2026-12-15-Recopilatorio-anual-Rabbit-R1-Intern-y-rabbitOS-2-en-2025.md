@@ -15,13 +15,16 @@ En 2025 Rabbit amplió la experiencia del r1 y lanzó un servicio de agentes ind
 | Fecha de 2025 | Hito |
 |---|---|
 | 16 de enero | Soporte multilingüe del dispositivo. |
+| 27 de enero | Ampliación de idiomas, variantes regionales y unidades meteorológicas. |
 | 30 de enero | Magic Voice con ElevenLabs. |
+| 12 de febrero | Animaciones de San Valentín y mejoras de interfaz y meteorología. |
 | 19 de febrero | Vista previa del Android Agent. |
 | 28 de febrero | Anuncio del premio iF. |
 | 20 de marzo | Developer Mode. |
 | 2 de abril | Prueba inicial gratuita de rabbitOS Intern. |
 | 18 de abril | Dos distinciones Red Dot. |
 | 1 de mayo | Renovación de Magic Camera y Freestyle. |
+| 9 de mayo | Envío por correo de resultados de consultas. |
 | 16 de mayo | Memoria y procedimientos personalizados. |
 | 13 de junio | Lanzamiento comercial independiente de Intern. |
 | 8 de septiembre | rabbitOS 2 y Creations. |
@@ -34,7 +37,7 @@ En 2025 Rabbit amplió la experiencia del r1 y lanzó un servicio de agentes ind
 | 24 de noviembre | Recuperación de imágenes Freestyle en la galería. |
 | 22 de diciembre | R-Cade temporada 2, cambios en Magic Camera y sincronización offline. |
 
-Esta tabla incluye tanto hitos como algunas correcciones relevantes. El archivo oficial conserva el detalle de todas sus entradas.
+La tabla incluye las 16 fechas de actualización identificadas en el archivo oficial de 2025, algunas agrupadas, junto con anuncios y reconocimientos. El registro original conserva el detalle de las correcciones.
 
 ## 🟠 Intern y Creations
 

@@ -15,11 +15,15 @@ Contenido elaborado con asistencia de IA (ChatGPT).
 | Fecha de 2026 | Hito |
 |---|---|
 | 29 de enero | DLAM, alfa de OpenClaw y anuncio de Cyberdeck. |
+| 5 de febrero | Correcciones de conexión e interacción con OpenClaw. |
+| 6 de febrero | Claude Opus 4.6 en Intern, Creations y DLAM. |
 | 20–27 de febrero | Shortcuts para DLAM y artículo de configuración. |
+| 18 de marzo | Correcciones de Apple Music, gestión autónoma de cuenta y tareas DLAM más largas. |
 | 25 de marzo | Renovación de Magic Recorder. |
 | 3 de abril | Entrada de voz dentro de Creations. |
 | 6 de abril | rabbitOS 2.1: Journal, Magic Camera V3 y personalización. |
 | 17 de abril | Mejoras de personalidad, caché y recordatorios. |
+| 28 de abril | Mejoras de velocidad de respuesta anunciadas por Rabbit. |
 | 18–20 de junio | rabbitOS 2.2, Claude Code y retorno del terminal. |
 | 10 de julio | rabbitOS 2.3, Hermes, OpenClaw V4 y BYOK para DLAM. |
 | 22 de julio | Correcciones remotas de cámara, Vision y nodos. |
@@ -51,7 +55,7 @@ OS3 y Rabbit Agent se documentan como beta experimental. La ejecución local de 
 
 Las notas generales del r1 y los anuncios de OS3 se publican en espacios distintos. Para mantener la documentación, revisa ambos, compara fechas y registra si cada cambio pertenece a firmware, servicio remoto o política comercial.
 
-La tabla es un índice de hitos, no un registro exhaustivo de cada corrección ni una predicción de lo que sucederá durante el resto de diciembre.
+La tabla recoge las 14 fechas de actualización de 2026 identificadas en las notas generales de r1, además de los anuncios de OS3 localizados. No enumera cada corrección individual ni anticipa acontecimientos posteriores a la fecha de corte.
 
 ## 🟠 Fuentes oficiales y referencias
 

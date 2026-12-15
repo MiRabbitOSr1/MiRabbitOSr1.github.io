@@ -18,15 +18,25 @@ Este recopilatorio sitúa los hitos de 2024 en orden cronológico. Resume las pr
 | 18 de enero | Colaboración con Perplexity para consultas de actualidad. |
 | 23 de abril | Primeras entregas a usuarios estadounidenses. |
 | 30 de abril | Primera actualización, con cambios de autonomía, conectividad y grabación. |
-| 22–23 de mayo | Wolfram Alpha; búsqueda con imágenes y mejoras de Vision. |
+| 2 de mayo | Ajustes de traducción y localización. |
+| 9 de mayo | Mejoras de QR, teclado, Bluetooth y redes. |
+| 17 de mayo | Wolfram Alpha, traductor con GPT-4o y exportación de transcripciones. |
+| 23 de mayo | Búsqueda visual y nuevas vistas de resultados. |
 | 30 de mayo | Magic Camera y conexión de Apple Music. |
+| 6 de junio | Control de ajustes por voz y audio estéreo. |
 | 13 de junio | Selección explícita de Wolfram o Perplexity y controles musicales por voz. |
 | 20 de junio | Recuperación de entradas del Journal y soporte de portales cautivos. |
+| 2 de julio | Generación musical con Suno y controles de conectividad por voz. |
 | 11 de julio | Beta rabbit para consultas más complejas y restablecimiento local. |
+| 18 de julio | Magic Camera Freestyle y ampliación de beta rabbit. |
 | Junio–julio | Investigación de exposición de claves y publicación del ensayo de seguridad. |
 | 1 de agosto | Vision en beta rabbit. |
 | 8 de agosto | Alarmas, temporizadores y redes ocultas. |
 | 13 de agosto | Expansión de ventas a la UE y Reino Unido. |
+| 15 de agosto | Orientación y navegación mediante beta rabbit. |
+| 3 de septiembre | Integración progresiva de beta rabbit en las consultas normales. |
+| 12 de septiembre | Acceso a los ajustes mediante la rueda. |
+| 17 de septiembre | Corrección regional y preparación de Teach Mode. |
 | 1 de octubre | Lanzamiento experimental de LAM Playground. |
 | 17–18 de octubre | Recordatorios y corrección de un fallo de la primera OTA. |
 | 14–19 de noviembre | Interfaz generativa y navegación con rueda. |
@@ -53,7 +63,7 @@ El precio sin suscripción necesaria, los conectores de Rabbithole y los pasos d
 
 ## 🟠 Archivo completo y alcance
 
-El foro conserva las notas de 2024, con entradas de firmware y actualizaciones remotas. Allí pueden consultarse las correcciones menores y detalles de cada lanzamiento. Esta síntesis selecciona hitos editoriales y no pretende sustituir ese registro ni certificar que todos los cambios fueron desplegados sin incidencias.
+La cronología incluye las 26 fechas de actualización identificadas en el archivo oficial de 2024, algunas agrupadas, además de hitos comerciales y de seguridad. Cada entrada resume cambios representativos, no todas las correcciones ni su disponibilidad efectiva.
 
 ## 🟠 Fuentes oficiales y referencias
 
