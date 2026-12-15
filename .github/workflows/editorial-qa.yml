@@ -31,18 +31,49 @@ jobs:
         run: bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/editorial-qa.yml" --destination _site
       - name: Verify the 93 posts and rendered destinations
         run: |
-          bundle exec ruby -rjekyll -e '
-            site = Jekyll::Site.new(Jekyll.configuration({"config"=>"_config.yml,#{ENV.fetch(\"RUNNER_TEMP\")}/editorial-qa.yml", "source"=>Dir.pwd, "destination"=>File.join(Dir.pwd,"_site")}))
-            site.read
-            docs = site.posts.docs
-            abort "Expected 93 posts, got #{docs.size}" unless docs.size == 93
-            urls = docs.map(&:url)
-            abort "Duplicate URLs" unless urls.uniq.size == docs.size
-            missing = docs.reject { |doc| File.file?(doc.destination(site.dest)) }
-            abort "Missing output: #{missing.map(&:path)}" unless missing.empty?
-            File.write("editorial-urls.txt", docs.map { |doc| doc.destination(site.dest) }.join("\n"))
-            puts "93 posts and unique rendered URLs verified"
-          '
+          python3 - <<'PY'
+          import collections, pathlib, re, unicodedata, urllib.parse
+          from html.parser import HTMLParser
+          root = pathlib.Path("_site")
+          def slug_key(value):
+              value = unicodedata.normalize("NFKD", urllib.parse.unquote(value)).casefold()
+              return "".join(c for c in value if c.isalnum())
+          expected = collections.Counter()
+          for f in pathlib.Path("_posts").glob("*.md"):
+              m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})-(.+)\.md", f.name)
+              if not m:
+                  raise SystemExit(f"Unexpected post filename: {f}")
+              expected[(*m.groups()[:3], slug_key(m[4]))] += 1
+          if sum(expected.values()) != 93 or len(expected) != 93:
+              raise SystemExit(f"Expected 93 unique source posts, got {sum(expected.values())}/{len(expected)}")
+          actual = collections.Counter()
+          paths = []
+          for f in root.rglob("*.html"):
+              parts = f.relative_to(root).parts
+              if len(parts) == 4 and re.fullmatch(r"\d{4}", parts[0]) and all(re.fullmatch(r"\d{2}", v) for v in parts[1:3]):
+                  actual[(*parts[:3], slug_key(f.stem))] += 1
+                  paths.append(f)
+          if actual != expected:
+              raise SystemExit(f"Missing posts: {expected - actual}; unexpected posts: {actual - expected}")
+          archive = next((p for p in (root / "archivo.html", root / "archivo/index.html") if p.is_file()), None)
+          if archive is None:
+              raise SystemExit("Missing rendered archive")
+          class ArchiveLinks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.paths = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == "a":
+                      href = dict(attrs).get("href", "")
+                      self.paths.add(urllib.parse.unquote(urllib.parse.urlsplit(href).path).lstrip("/"))
+          parser = ArchiveLinks()
+          parser.feed(archive.read_text(encoding="utf-8"))
+          missing = [str(f) for f in paths if urllib.parse.unquote(f.relative_to(root).as_posix()) not in parser.paths]
+          if missing:
+              raise SystemExit(f"Posts missing from rendered archive: {missing}")
+          pathlib.Path("editorial-urls.txt").write_text("\n".join(str(f) for f in sorted(paths)), encoding="utf-8")
+          print("PASS: 93 source posts, 93 matching HTML files, 93 unique destinations, all linked in archive")
+          PY
       - name: Extract and probe public reference links
         run: |
           python3 - <<'PY'
