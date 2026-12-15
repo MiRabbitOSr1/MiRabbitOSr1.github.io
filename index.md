@@ -7,27 +7,41 @@ layout: page
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: center; /* Centers the flex children horizontally */
+    justify-content: center;
+    max-width: 100%;
   }
   .flex-child {
-    flex: 1;
-    min-width: 250px; /* Ensures the text doesn't get too narrow */
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 100%;
     margin: 10px;
     display: flex;
-    justify-content: center; /* Centers the video within the flex child */
+    justify-content: center;
+  }
+  .flex-child a {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    text-align: center;
   }
   .flex-child video {
-    width: 40%; /* Reduces the video size to 30% of its original size */
+    display: block;
+    width: 40%;
+    max-width: 100%;
     height: auto;
-    pointer-events: none; /* Prevents interaction with the video */
+    margin: 0 auto;
+    pointer-events: none;
+  }
+  .page-content img {
+    max-width: 100%;
+    height: auto;
   }
   @media (max-width: 768px) {
     .flex-child {
-      flex: 100%;
+      flex: 1 1 100%;
     }
     .flex-child video {
-      max-width: 60%;
-      width: auto; /* Adjusts width to be more responsive on smaller screens */
+      width: 60%;
     }
   }
 </style>
