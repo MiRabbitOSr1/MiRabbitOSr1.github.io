@@ -34,7 +34,7 @@ layout: page
 
 <div class="flex-container">
   <div class="flex-child">
-    <a href="https://community.rabbit.tech/t/r1-en-espana">
+    <a href="https://forum.rabbitcommunity.tech/t/r1-en-espana/9110">
       <video autoplay loop muted>
         <source src="assets/videos/rabbit-idle.mp4" type="video/mp4">
       </video>

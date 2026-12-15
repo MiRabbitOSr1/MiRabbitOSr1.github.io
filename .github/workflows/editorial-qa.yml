@@ -108,7 +108,12 @@ jobs:
           for r in result:
               if r["status"] is None or r["status"] >= 400:
                   print(json.dumps(r,ensure_ascii=False))
-          print("HTTP 404/410:",sum(r["status"] in (404,410) for r in result))
+          broken = [r for r in result if r["status"] in (404,410)]
+          print("HTTP 404/410:",len(broken))
+          print("Access restricted (403):",sum(r["status"] == 403 for r in result))
+          print("Other failures:",sum(r["status"] is None or (r["status"] >= 400 and r["status"] not in (403,404,410)) for r in result))
+          if broken:
+              raise SystemExit("Broken external links detected")
           PY
       - uses: actions/upload-artifact@v4
         if: always()

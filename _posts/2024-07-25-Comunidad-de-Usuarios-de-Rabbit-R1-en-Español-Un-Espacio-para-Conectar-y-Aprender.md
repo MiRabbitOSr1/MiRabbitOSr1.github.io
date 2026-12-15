@@ -15,7 +15,7 @@ El [foro Rabbit Community](https://forum.rabbitcommunity.tech/) cuenta con el hi
 Esta web conserva las guías de 2024 y revisa su contenido para incorporar OS3. Puedes proponer cambios en el repositorio mediante Issues y pull requests.
 
 #### 🟠 Recursos comunitarios históricos
-En julio de 2024 recomendamos el foro de [El Tecnologuía](https://eltecnologuia.com/foro-rabbit-r1/) y su [Telegram](https://t.me/rabbitr1esp). Se conservan como referencias históricas; no hemos confirmado su actividad ni disponibilidad actual.
+En julio de 2024 recomendamos el foro de El Tecnologuía y su [Telegram](https://t.me/rabbitr1esp). El enlace del foro devuelve HTTP 410 en la comprobación del 15 de diciembre de 2026 y se ha retirado. El canal de Telegram se conserva como referencia histórica, sin confirmar su actividad actual. Para consultas nuevas, utiliza el foro Rabbit Community.
 
 #### 🟠 Un espacio para todos
 Al pedir ayuda, indica versión, país, modo del r1, pasos y resultado esperado. No publiques números de serie, claves API, contraseñas ni datos privados. Para incidencias de cuenta, compra o garantía, utiliza el soporte oficial, no el foro público.
