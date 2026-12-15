@@ -11,15 +11,15 @@ Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afa
 La privacidad debe evaluarse a partir de la política vigente y de los permisos que concedemos, no de la suposición de que el dispositivo no guarda datos. Rabbit OS3 es un sistema híbrido y trata información de cuenta, uso y contenido.
 
 ## 🟠 Qué datos pueden intervenir
-Según el servicio utilizado, Rabbit puede tratar identificadores de dispositivo, mensajes, voz, fotografías, archivos, diagnóstico e información de la cuenta. Las peticiones pueden llegar a proveedores de modelos y herramientas. Un modelo local no implica que todo OS3 funcione sin nube.
+Según el servicio utilizado, Rabbit puede tratar identificadores de dispositivo, mensajes, voz, fotografías, archivos, diagnóstico e información de la cuenta. Las peticiones pueden llegar a proveedores de modelos y herramientas. Un modelo local no implica que todo OS3 funcione sin nube: según las condiciones del servicio, contenido pertinente y peticiones pueden pasar por los servidores de Rabbit y el proveedor seleccionado. Las claves BYOK se almacenan cifradas en servidores de Rabbit.
 
 ## 🟠 Permisos y aplicaciones
 En OS3 abre Settings → Permissions y revisa cuándo debe consultarte antes de actuar. Concede acceso solo a los equipos y recursos necesarios. Las aplicaciones conectadas conservan su autenticación en el equipo que las ejecuta según Rabbit; aun así, pueden acceder a datos autorizados. No compartas contraseñas ni claves API en conversaciones o capturas.
 
 ## 🟠 Exportación y eliminación
 1. Entra en [OS3](https://os3.rabbit.tech/) → Settings → Account.
-2. Solicita una exportación de datos y descarga el ZIP cuando esté listo; comprueba qué categorías incluye la opción seleccionada.
-3. Si quieres cerrar la cuenta, consulta el procedimiento de eliminación y guarda primero los datos necesarios.
+2. Selecciona Export data y elige todos los datos o solo datos del r1; esta última opción excluye las conversaciones. Descarga el ZIP cuando esté listo.
+3. Distingue Delete all your data (conserva la cuenta) de Delete account (cierra la cuenta). Exporta antes lo que necesites y restablece el r1 antes de eliminar la cuenta si quieres borrar sus datos locales.
 
 El restablecimiento de fábrica limpia información local del r1, pero no elimina la cuenta ni los datos remotos. Desvincular el r1 tampoco equivale a borrarlos. Los archivos de ordenadores conectados deben gestionarse aparte.
 

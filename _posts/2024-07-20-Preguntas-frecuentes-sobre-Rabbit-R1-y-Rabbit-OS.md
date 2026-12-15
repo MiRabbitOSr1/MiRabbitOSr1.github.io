@@ -26,11 +26,11 @@ Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afa
 
 **¿Qué es OS3?** La plataforma agéntica de Rabbit, con modelos, contexto, skills y ordenadores conectados. Puedes usarla sin r1.
 
-**¿Necesito suscripción?** Hay uso gratuito inicial del modelo alojado y planes de 20, 99 y 199 USD al mes. Con un modelo propio puedes pagar al proveedor correspondiente; Retro Mode ofrece el asistente clásico en r1.
+**¿Necesito suscripción?** Hay uso gratuito inicial del modelo alojado (una sola asignación por cuenta) y planes de 20, 99 y 199 USD al mes. Con un modelo propio puedes pagar al proveedor correspondiente; Retro Mode ofrece el asistente clásico en r1 y pausa allí Intern, Creations y las acciones de OS3; la cuenta web sigue funcionando.
 
 **¿Qué es BYOK?** Usar una clave de un proveedor compatible. También se admiten modelos en equipos conectados y endpoints compatibles.
 
-**¿Dónde están mis datos de Rabbithole?** En OS3 puedes solicitar una exportación desde Settings → Account. No necesitas una clave API para exportar.
+**¿Dónde están mis datos de Rabbithole?** En OS3 puedes solicitar una exportación desde Settings → Account → Export data. No necesitas una clave API. Selecciona solo datos del r1 o todos los datos según lo que necesites; los contenidos históricos ya no se pueden consultar en el antiguo portal.
 
 **¿Es lo mismo desvincular, restablecer y eliminar la cuenta?** No. Desvincular quita la asociación; restablecer elimina datos locales; eliminar la cuenta afecta al servicio remoto según su política.
 
@@ -42,7 +42,8 @@ Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afa
 
 - [Soporte oficial](https://www.rabbit.tech/support)
 - [OS3](https://www.rabbit.tech/support/article/rabbitos-3)
-- [Precios](https://www.rabbit.tech/pricing)
+- [Precios](https://www.rabbit.tech/support/article/os3-pricing)
+- [Retro Mode](https://www.rabbit.tech/support/article/rabbit-r1-retro-mode)
 - [Exportación](https://www.rabbit.tech/support/article/delete-rabbit-data)
 - [Spotify](https://www.rabbit.tech/support/article/rabbit-r1-spotify)
 - [Privacidad](https://www.rabbit.tech/privacy-policy)

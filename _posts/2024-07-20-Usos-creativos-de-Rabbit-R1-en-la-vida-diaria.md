@@ -14,7 +14,7 @@ La creatividad con el r1 no se limita a hacer preguntas. Estas propuestas son pu
 Abre la cámara y solicita una interpretación visual o un estilo con Magic Camera Freestyle. Por ejemplo: «Convierte esta escena en una ilustración retro de ciencia ficción». Consulta el material en OS3 → Settings → r1 → r1 media. No fotografíes información sensible sin permiso.
 
 ## 🟠 Voz e interfaz
-Magic Voice permite personalizar una voz y Magic Interface modificar la apariencia de determinados resultados. Activa las funciones que lo requieran en los ajustes de tu cuenta. Evita imitar a personas reales sin autorización.
+Magic Voice permite personalizar una voz y Magic Interface modificar la apariencia de determinados resultados. Magic Voice se activa desde Settings → r1 en OS3; Magic Interface se configura desde el dispositivo mediante voz o imagen y es experimental. Evita imitar a personas reales sin autorización.
 
 ## 🟠 Diario, música e ideas
 Utiliza Magic Recorder para capturar ideas, entrevistas autorizadas y notas. Añade marcadores o fotografías durante una grabación. Pide una estructura de canción o una lista de ideas; no presupongas acceso a Suno, Midjourney o Spotify como en 2024.

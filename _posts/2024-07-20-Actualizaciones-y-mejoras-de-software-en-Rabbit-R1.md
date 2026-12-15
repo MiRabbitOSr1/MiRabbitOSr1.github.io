@@ -18,13 +18,13 @@ La publicación original resumía las novedades de julio de 2024. Desde entonces
 
 #### 🟠 ¿Qué cambia con OS3?
 
-El r1 es una interfaz física de OS3. El sistema puede coordinar modelos, aplicaciones y ordenadores conectados; admite modelos propios y mantiene contexto entre canales. El servicio alojado tiene límites de uso y planes de pago. Retro Mode conserva el asistente clásico.
+El r1 es una interfaz física de OS3. El sistema puede coordinar modelos, aplicaciones y ordenadores conectados; admite modelos propios y mantiene contexto entre canales. El servicio alojado tiene límites de uso y planes de pago. Retro Mode conserva el asistente clásico en r1, desactiva las acciones de OS3 sobre él y pausa Intern y Creations en el dispositivo.
 
 #### 🟠 Instalación y disponibilidad
 
 1. Accede a [OS3](https://os3.rabbit.tech/) con tu cuenta Rabbit.
 2. Completa la configuración de OS3 y comprueba la vinculación del r1.
-3. En el dispositivo abre Ajustes → Device → OTA update para comprobar el firmware. Mantén una conexión estable y suficiente batería.
+3. En el dispositivo abre Ajustes → Device → OTA update para comprobar el firmware. Para la descarga automática, Rabbit indica Wi-Fi y batería superior al 50 %. Reinicia cuando el dispositivo lo solicite. Las actualizaciones en la nube se aplican sin intervención.
 4. Consulta las notas oficiales antes de atribuir una función a una versión concreta.
 
 La activación de OS3 en la cuenta y la instalación de una OTA son operaciones distintas. Este artículo resume hitos, no sustituye al changelog íntegro.

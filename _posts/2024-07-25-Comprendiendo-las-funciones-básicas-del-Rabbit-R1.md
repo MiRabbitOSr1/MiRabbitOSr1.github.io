@@ -20,7 +20,7 @@ El botón lateral sirve para hablar; la pantalla táctil y la rueda permiten nav
 - **Personalización:** Magic Camera, Magic Voice y Magic Interface.
 
 ## 🟠 Funciones de OS3
-El r1 puede consultar el mismo contexto de trabajo que otros canales de OS3. Las tareas sobre equipos y aplicaciones requieren configuración y permisos. Para usar el asistente clásico, activa Retro Mode en Settings → r1 desde OS3.
+El r1 comparte memoria y contexto relevante con otros canales de OS3, aunque cada canal mantiene su propio hilo de conversación. Las tareas sobre equipos y aplicaciones requieren configuración y permisos. Para usar el asistente clásico, activa Retro Mode en Settings → r1 desde OS3; esta opción pausa Intern y Creations en r1 y evita que OS3 actúe sobre el dispositivo.
 
 ## 🟠 Antes de empezar
 Necesitas una cuenta vinculada y conectividad para la mayoría de funciones de IA. Mantén el firmware actualizado, revisa los límites del modelo y consulta los servicios soportados; Spotify ya no es una integración nativa. No consideres las respuestas como instrucciones infalibles.
