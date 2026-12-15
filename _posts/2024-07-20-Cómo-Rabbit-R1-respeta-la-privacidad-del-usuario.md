@@ -2,16 +2,35 @@
 tags: ["Seguridad y Privacidad"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-Rabbit R1 ha sido diseñado con un enfoque riguroso en la privacidad del usuario. A continuación, se detallan las medidas de seguridad implementadas y cómo el dispositivo opera para proteger la información personal de los usuarios:
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. La firma anterior identifica la versión original.*
 
-1. **Operación sin Almacenamiento de Datos Personales**: Rabbit R1 está diseñado para funcionar sin la necesidad de almacenar datos personales. Esto significa que ninguna información sensible del usuario se guarda en el dispositivo, eliminando el riesgo de filtraciones de datos.
+La privacidad debe evaluarse a partir de la política vigente y de los permisos que concedemos, no de la suposición de que el dispositivo no guarda datos. Rabbit OS3 es un sistema híbrido y trata información de cuenta, uso y contenido.
 
-2. **Sin Necesidad de Cuentas Proxy**: A diferencia de otros dispositivos que requieren la creación de cuentas proxy para su funcionamiento, Rabbit R1 no necesita que los usuarios creen o utilicen cuentas adicionales. Esto reduce la cantidad de información personal que se comparte y almacena, mejorando así la privacidad.
+## 🟠 Qué datos pueden intervenir
+Según el servicio utilizado, Rabbit puede tratar identificadores de dispositivo, mensajes, voz, fotografías, archivos, diagnóstico e información de la cuenta. Las peticiones pueden llegar a proveedores de modelos y herramientas. Un modelo local no implica que todo OS3 funcione sin nube.
 
-3. **Medidas de Seguridad Avanzadas**: Rabbit R1 incorpora diversas medidas de seguridad avanzadas para proteger la información del usuario. Estas medidas incluyen encriptación de datos y protocolos de seguridad robustos que aseguran que cualquier comunicación o interacción con el dispositivo sea segura.
+## 🟠 Permisos y aplicaciones
+En OS3 abre Settings → Permissions y revisa cuándo debe consultarte antes de actuar. Concede acceso solo a los equipos y recursos necesarios. Las aplicaciones conectadas conservan su autenticación en el equipo que las ejecuta según Rabbit; aun así, pueden acceder a datos autorizados. No compartas contraseñas ni claves API en conversaciones o capturas.
 
-4. **Transparencia y Control del Usuario**: Los usuarios de Rabbit R1 tienen un control total sobre su información. El dispositivo proporciona opciones claras y transparentes para gestionar la privacidad, permitiendo a los usuarios decidir qué datos compartir y con quién.
+## 🟠 Exportación y eliminación
+1. Entra en [OS3](https://os3.rabbit.tech/) → Settings → Account.
+2. Solicita una exportación de datos y descarga el ZIP cuando esté listo; comprueba qué categorías incluye la opción seleccionada.
+3. Si quieres cerrar la cuenta, consulta el procedimiento de eliminación y guarda primero los datos necesarios.
+
+El restablecimiento de fábrica limpia información local del r1, pero no elimina la cuenta ni los datos remotos. Desvincular el r1 tampoco equivale a borrarlos. Los archivos de ordenadores conectados deben gestionarse aparte.
+
+## 🟠 Recomendaciones de seguridad
+Activa el código de bloqueo, utiliza Lost Mode si pierdes el dispositivo, revisa los agentes externos, limita permisos y evita usar datos sensibles sin conocer el tratamiento. En la UE puedes ejercer los derechos previstos por el RGPD; consulta la política oficial y contacta con soporte. Ninguna medida elimina todos los riesgos.
+
+Esta guía comunitaria no constituye una auditoría independiente de seguridad ni asesoramiento jurídico.
+
+## 🟠 Fuentes oficiales
+
+- [Política de privacidad](https://www.rabbit.tech/privacy-policy)
+- [Exportación y eliminación](https://www.rabbit.tech/support/article/delete-rabbit-data)
+- [Ajustes](https://www.rabbit.tech/support/article/rabbit-r1-settings)
+- [Condiciones de uso](https://www.rabbit.tech/terms-of-use)

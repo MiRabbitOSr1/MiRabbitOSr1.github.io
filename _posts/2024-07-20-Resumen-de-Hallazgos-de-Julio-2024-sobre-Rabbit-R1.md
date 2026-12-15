@@ -2,111 +2,24 @@
 tags: ["Resúmenes y Reportes"]
 ---
 
-Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
 
-En julio de 2024, nuestra comunidad ha estado trabajando arduamente para explorar y maximizar las capacidades del Rabbit R1. A continuación, presentamos un resumen de los avances, descubrimientos y casos de prueba más destacados.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
 
-## Recursos Clave y Enlaces Útiles
+> **Archivo histórico de julio de 2024.** Los procedimientos de LAMatHome y enlaces originales se conservan en el historial Git, no se presentan como instrucciones vigentes. Rabbithole fue sustituido por OS3. No reutilices tokens de sesión, contraseñas ni automatizaciones de 2024 sin revisar su seguridad y compatibilidad.
 
-### 🟠 Repositorios y Herramientas
+## 🟠 Hallazgos originales
+La comunidad exploró LAMatHome, herramientas de prompts para Magic Camera, repositorios de recursos y guías de Python, Git y Markdown. La [conversación original](https://forum.rabbitcommunity.tech/t/r1-en-espana/9110/9) conserva el contexto de aquellas pruebas.
 
-- [Web de Mi Rabbitos](https://mirabbitosr1.github.io){:target="_blank"}
-- [GitHub Repo: LAMatHome](https://github.com/dot-Justin/LAMatHome){:target="_blank"}
-- [Magicam Prompter Tool](https://dotjust.in/tools/magicam_prompter/){:target="_blank"}
-- [Awesome Rabbit R1](https://github.com/sayhiben/awesome-rabbit-r1){:target="_blank"}
+## 🟠 Recursos históricos
+- [LAMatHome](https://github.com/dot-Justin/LAMatHome) (proyecto comunitario, compatibilidad actual no comprobada).
+- [Awesome Rabbit R1](https://github.com/sayhiben/awesome-rabbit-r1) (recopilación comunitaria).
 
-### 🟠 Artículos Educativos en Español
+## 🟠 Alternativas actuales
+Rabbit Agent y las aplicaciones conectadas de OS3 permiten operar con recursos autorizados de un ordenador. BYOK permite elegir un proveedor o modelo compatible. No se requiere recuperar tokens de la antigua web para exportar datos. Los ejemplos originales pueden consultarse en la [versión de 2024](https://github.com/MiRabbitOSr1/MiRabbitOSr1.github.io/blob/b8c6aac02e4890262421ad1e3b06430cfd4cbe82/_posts/2024-07-20-Resumen-de-Hallazgos-de-Julio-2024-sobre-Rabbit-R1.md).
 
-1. **Introducción al Formato Markdown**
-   - Aprende a utilizar Markdown para formatear tus documentos y publicaciones en la *rabbit community* de manera sencilla y eficiente.
-   - [Leer Artículo](https://medium.com/@axelfernandezcurros/introducci%C3%B3n-al-formato-markdown-0486e5b47809){:target="_blank"}
-
-2. **Programación en Python para Principiantes: Una Guía Integral**
-   - Una guía completa para aquellos que quieren iniciarse en la programación con Python, uno de los lenguajes más populares y versátiles.
-   - [Leer Artículo](https://medium.com/@axelfernandezcurros/programaci%C3%B3n-en-python-para-principiantes-una-gu%C3%ADa-integral-7e0b87016f84){:target="_blank"}
-
-3. **Tu Guía Completa de Iniciado con Git**
-   - Descubre los fundamentos de Git, el sistema de control de versiones más utilizado, y mejora tu flujo de trabajo de desarrollo.
-   - [Leer Artículo](https://medium.com/@axelfernandezcurros/tu-gu%C3%ADa-completa-de-iniciado-con-git-b6b475bb6991){:target="_blank"}
-
-## Guía para Configurar y Usar LAMatHome con Rabbit R1
-
-### 🟠 Pasos para Configuración
-
-1. **Instalación de Git y Python**
-   - [Instrucciones para Git](https://community.rabbit.tech/t/r1-en-espana/9110/9?u=afaces){:target="_blank"}
-   - [Instrucciones para Python](https://community.rabbit.tech/t/r1-en-espana/9110/9?u=afaces){:target="_blank"}
-
-2. **Clonación del Repositorio**
-   ```powershell
-   cd Documentos\git
-   git clone https://github.com/dot-Justin/LAMatHome
-   ```
-
-3. **Creación del Entorno Virtual de Python**
-   ```powershell
-   cd LAMatHome
-   python -m venv venv
-   ```
-
-4. **Actualización de pip e Instalación de Dependencias**
-   ```powershell
-   .\venv\Scripts\python.exe -m pip install pip --upgrade
-   .\venv\Scripts\python.exe -m pip install -r .\requirements.txt
-   .\venv\Scripts\python.exe -m pip install open-interpreter
-   .\venv\Scripts\python.exe -m playwright install
-   ```
-
-### 🟠 Archivo `.env`
-
-Para que el sistema funcione correctamente, es necesario rellenar el archivo `.env` con las claves y credenciales apropiadas:
-```powershell
-RH_ACCESS_TOKEN=''
-GROQ_API_KEY=''
-DC_EMAIL=''
-DC_PASS=''
-FB_EMAIL=''
-FB_PASS=''
-G_HOME_EMAIL=''
-G_HOME_PASS=''
-```
-
-### 🟠 Ejecución del Script Principal
-```powershell
-.\venv\Scripts\python.exe main.py
-```
-**Nota:** Las claves de Rabbit caducan a diario, asegúrate de actualizarlas regularmente.
-
-### 🟠 Automatización en Windows
-1. **Archivo `.bat`**
-   ```powershell
-   @echo off
-   set powershellScriptPath=%USERPROFILE%\Documents\git\LAMatHome\runLAMatHome.ps1
-   set powershellPath=C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
-   start "" "%powershellPath%" "%powershellScriptPath%"
-   ```
-
-2. **Archivo `runLAMatHome.ps1`**
-   ```powershell
-   $LAMatHomePath = [System.IO.Path]::Combine([Environment]::GetFolderPath("Documents"), "git", "LAMatHome")
-   cd $LAMatHomePath
-   git fetch
-   git pull
-   .\venv\Scripts\python.exe -m pip install pip --upgrade
-   .\venv\Scripts\python.exe -m pip install -r .\requirements.txt --upgrade
-   .\venv\Scripts\python.exe main.py
-   ```
-
-3. **Añadir `.bat` al Inicio del Sistema**
-   - Presiona `Win + R`, escribe `shell:startup` y presiona `Enter`.
-   - Copia el archivo `.bat` en la carpeta que se abrirá.
-
-4. **Permitir la Ejecución de Scripts de PowerShell**
-   ```powershell
-   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-   ```
-
-## Notas Adicionales
-
-- [Magic Camera Photos Thread](https://community.rabbit.tech/t/magic-camera-photos-thread/151){:target="_blank"}
-- [Magic Camera Freestyle Photos Thread](https://community.rabbit.tech/t/magic-camera-freestyle-photos-thread/12429){:target="_blank"}
+## 🟠 Fuentes oficiales
+- [OS3](https://www.rabbit.tech/support/article/rabbitos-3)
+- [Rabbit Agent](https://www.rabbit.tech/support/article/rabbit-agent)
+- [Aplicaciones conectadas](https://www.rabbit.tech/support/article/os3-connected-apps)
+- [Exportación](https://www.rabbit.tech/support/article/delete-rabbit-data)

@@ -2,20 +2,34 @@
 tags: ["Comunidad y Contribuciones"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-El desarrollo del Rabbit r1 ha sido un esfuerzo colaborativo que ha contado con la valiosa participación de nuestra comunidad de usuarios. Desde sugerencias de características hasta la creación de contenido y soluciones personalizadas, la comunidad ha jugado un papel crucial en la evolución de Rabbit r1.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
 
-## Sugerencias de Características
-Una de las formas más significativas en que la comunidad ha contribuido es a través de sugerencias de características. Los usuarios han proporcionado ideas innovadoras y retroalimentación constante que han ayudado a dar forma a las funcionalidades del Rabbit r1. Estas sugerencias han sido recopiladas y discutidas en plataformas como Discord y el sitio web de la comunidad.
+La comunidad puede ayudar a mejorar la utilidad de Rabbit R1 y OS3 aportando pruebas, ideas, tutoriales y soluciones reproducibles.
 
-## Creación de Contenido
-La comunidad también ha sido fundamental en la creación de contenido. Desde tutoriales y guías hasta ejemplos de uso y casos de estudio, los usuarios han compartido su conocimiento y experiencia para ayudar a otros a aprovechar al máximo el Rabbit r1. Este contenido ha sido una fuente invaluable de aprendizaje y ha enriquecido la documentación oficial.
+## 🟠 Sugerencias de características
+Describe el problema, el caso de uso y el resultado deseado. Distingue una función anunciada de una función disponible. Consulta primero las notas oficiales para evitar duplicados.
 
-## Soluciones Personalizadas
-Además de las sugerencias y el contenido, muchos usuarios han desarrollado soluciones personalizadas para satisfacer sus necesidades específicas. Estas soluciones han sido compartidas con la comunidad, permitiendo que otros usuarios se beneficien de estas innovaciones. La colaboración y el intercambio de ideas han sido pilares fundamentales en el crecimiento de Rabbit r1.
+## 🟠 Creación de contenido
+Publica guías con fecha de revisión, requisitos y fuentes. Incluye la versión del dispositivo y el modo utilizado (OS3 o Retro Mode), indica si se ha realizado una prueba real y declara la asistencia de IA.
 
-## Plataformas de Interacción
-La interacción con la comunidad se ha facilitado a través de plataformas como [Discord](https://discord.com/invite/rabbitinc) y [el sitio web de la comunidad](https://community.rabbit.tech). Estos espacios han permitido una comunicación fluida y un intercambio de ideas constante, fortaleciendo el vínculo entre los desarrolladores y los usuarios.
+## 🟠 Soluciones personalizadas
+Explora Creations, skills, modelos propios y aplicaciones conectadas. Si compartes código, incluye licencia, instrucciones, dependencias, limitaciones y advertencias de seguridad. Prueba con un entorno aislado y no publiques credenciales.
+
+## 🟠 Informar de errores
+Incluye pasos para reproducir, resultado esperado y observado, versión, región y configuración pertinente. Elimina datos personales de logs y capturas. No publiques información de vulnerabilidades explotables sin coordinar su comunicación responsable.
+
+## 🟠 Plataformas de interacción
+Usa el foro para experiencias y sugerencias, soporte para incidencias privadas y el repositorio de MiRabbitOSr1 para mejorar los artículos en español. Las propuestas comunitarias no constituyen compromisos oficiales de desarrollo.
+
+## 🟠 Fuentes y referencias
+
+- [Foro](https://forum.rabbitcommunity.tech/)
+- [Anuncios oficiales](https://forum.rabbitcommunity.tech/c/from-the-team/11)
+- [Notas de versión](https://forum.rabbitcommunity.tech/t/rabbitos-release-notes/40)
+- [Funciones](https://www.rabbit.tech/support/article/rabbit-r1-features)
+- [Soporte](https://www.rabbit.tech/support)
+- [Repositorio](https://github.com/MiRabbitOSr1/MiRabbitOSr1.github.io)

@@ -2,49 +2,47 @@
 tags: ["Preguntas Frecuentes (FAQ)"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-1. ¿Qué es el Rabbit R1?
-    El Rabbit R1 es un dispositivo de inteligencia artificial portátil que puede realizar diversas tareas, incluida la búsqueda por voz, la reproducción de música y la realización de pedidos en línea.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. La firma anterior identifica la versión original.*
 
-2. ¿Cómo se configura el Rabbit R1?
-    Para configurar el Rabbit R1, sigue el manual de inicio rápido que viene con el dispositivo. Generalmente, incluye pasos para conectarlo a tu red Wi-Fi y sincronizarlo con tu cuenta de usuario.
+## 🟠 Rabbit R1
 
-3. ¿Cuáles son las capacidades del Rabbit R1?
-    El Rabbit R1 puede realizar tareas como:
-        Búsqueda por voz
-        Reproducción de música
-        Realización de pedidos en línea
-        Control de dispositivos inteligentes en el hogar
-        Navegación por internet
-        Responder preguntas generales
+**¿Qué es y cómo se configura?** Un dispositivo portátil con voz y cámara. Cárgalo, conéctalo a una red y vincúlalo a tu cuenta en [rabbit.tech/activate](https://rabbit.tech/activate).
 
-4. ¿Cómo se actualiza el Rabbit R1?
-    Las actualizaciones del Rabbit R1 se realizan automáticamente cuando el dispositivo está conectado a internet. Asegúrate de que esté siempre conectado para recibir las últimas mejoras y parches de seguridad.
+**¿Qué puedo hacer?** Consultas, traducción, visión, grabación, temporizadores y funciones agénticas compatibles. Comprueba las prestaciones vigentes y los requisitos de cada servicio.
 
-5. ¿Qué hacer si el Rabbit R1 no responde?
-    Si el Rabbit R1 no responde, intenta reiniciarlo. Si el problema persiste, consulta el manual de usuario para obtener más soluciones de problemas o contacta al soporte técnico de Rabbit Inc.
+**¿Funciona sin Internet?** No para las principales peticiones a modelos en la nube. Algunas operaciones locales pueden estar disponibles; Magic Camera Freestyle y visión mediante voz requieren conexión.
 
-# rabbitOS
+**¿Puedo seguir utilizando Spotify?** No existe ya la integración nativa con Spotify en r1.
 
-1. ¿Qué es rabbitOS?
-    rabbitOS es el sistema operativo que impulsa el Rabbit R1. Está diseñado específicamente para optimizar el rendimiento y las capacidades del dispositivo.
+**¿Cómo actualizo el dispositivo?** En Settings → Device → OTA update. OS3 se activa además desde la cuenta web.
 
-2. ¿Cuáles son las capacidades de rabbitOS?
-    rabbitOS incluye varias capacidades avanzadas, tales como:
-        Gestión eficiente de recursos para maximizar la duración de la batería.
-        Soporte para comandos de voz y procesamiento de lenguaje natural.
-        Integración con servicios en la nube para almacenamiento y procesamiento de datos.
-        Seguridad avanzada para proteger la información del usuario.
-        Actualizaciones automáticas para mantener el sistema operativo al día.
+**¿Qué hago si falla?** Comprueba carga, red y actualización. Consulta soporte antes de un restablecimiento de fábrica.
 
-3. ¿Cómo se interactúa con rabbitOS?
-    La interacción con rabbitOS se realiza principalmente a través de comandos de voz. El sistema está diseñado para entender y ejecutar una amplia gama de comandos, desde la reproducción de música hasta la búsqueda de información en internet.
+## 🟠 rabbitOS y OS3
 
-4. ¿rabbitOS es compatible con otros dispositivos?
-    Sí, rabbitOS está diseñado para ser compatible con una variedad de dispositivos inteligentes en el hogar, permitiendo el control de luces, termostatos, cámaras de seguridad, y más.
+**¿Qué es OS3?** La plataforma agéntica de Rabbit, con modelos, contexto, skills y ordenadores conectados. Puedes usarla sin r1.
 
-5. ¿Cómo se asegura la privacidad en rabbitOS?
-    rabbitOS implementa varias medidas de seguridad para proteger la privacidad del usuario, incluyendo encriptación de datos, autenticación segura y opciones de configuración de privacidad personalizables.
+**¿Necesito suscripción?** Hay uso gratuito inicial del modelo alojado y planes de 20, 99 y 199 USD al mes. Con un modelo propio puedes pagar al proveedor correspondiente; Retro Mode ofrece el asistente clásico en r1.
+
+**¿Qué es BYOK?** Usar una clave de un proveedor compatible. También se admiten modelos en equipos conectados y endpoints compatibles.
+
+**¿Dónde están mis datos de Rabbithole?** En OS3 puedes solicitar una exportación desde Settings → Account. No necesitas una clave API para exportar.
+
+**¿Es lo mismo desvincular, restablecer y eliminar la cuenta?** No. Desvincular quita la asociación; restablecer elimina datos locales; eliminar la cuenta afecta al servicio remoto según su política.
+
+**¿Puede controlar cualquier dispositivo de casa?** No necesariamente. Depende de la integración, el equipo conectado y sus permisos.
+
+**¿Cómo protejo mis datos?** Revisa permisos, código de bloqueo y política de privacidad. Evita conceder acceso innecesario.
+
+## 🟠 Fuentes oficiales
+
+- [Soporte oficial](https://www.rabbit.tech/support)
+- [OS3](https://www.rabbit.tech/support/article/rabbitos-3)
+- [Precios](https://www.rabbit.tech/pricing)
+- [Exportación](https://www.rabbit.tech/support/article/delete-rabbit-data)
+- [Spotify](https://www.rabbit.tech/support/article/rabbit-r1-spotify)
+- [Privacidad](https://www.rabbit.tech/privacy-policy)

@@ -2,17 +2,35 @@
 tags: ["Introducción y Conceptos Básicos"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-El Rabbit R1 es un dispositivo innovador que busca transformar la forma en que los usuarios interactúan con la tecnología. Utilizando inteligencia artificial, Rabbit R1 facilita las tareas diarias a través de comandos de voz y un sistema operativo intuitivo.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. La firma anterior identifica la versión original.*
 
-# Descripción General de Rabbit R1
+## Descripción general de Rabbit R1
 
-El Rabbit R1 es un dispositivo portátil que se interactúa principalmente mediante comandos de voz. Equipado con una pantalla táctil de 2.88 pulgadas, una cámara giratoria para tomar fotos y videos, y una rueda de desplazamiento/botón, Rabbit R1 está diseñado para ser un asistente personal eficiente y accesible. Su inteligencia artificial permite una interacción natural y fluida con el usuario, eliminando la necesidad de traducir solicitudes.
-Aspectos Innovadores
-Rabbit R1 representa un nuevo paradigma en la interacción humano-máquina. A diferencia de los dispositivos tradicionales, Rabbit R1 aprende directamente cómo las personas interactúan con las aplicaciones, recreando con precisión las solicitudes del usuario. Este enfoque elimina la barrera entre el usuario y la tecnología, haciendo que la interacción sea más intuitiva y eficiente.
+El Rabbit R1 (r1) es un dispositivo de bolsillo presentado en enero de 2024. Combina voz, pantalla táctil, rueda y una cámara orientable. Su planteamiento inicial consistía en transformar instrucciones en acciones mediante el Large Action Model (LAM).
 
-# Impacto en la Vida Diaria
-Rabbit R1 tiene el potencial de mejorar significativamente la vida diaria al hacer la tecnología más accesible y fácil de usar. Por ejemplo, puede ayudar a los usuarios a gestionar sus agendas, controlar dispositivos inteligentes en el hogar, y proporcionar información en tiempo real mediante comandos de voz. Su diseño intuitivo y su capacidad para aprender de las interacciones del usuario lo convierten en una herramienta valiosa para simplificar tareas cotidianas.
+### 🟠 Del asistente al ecosistema OS3
+A partir de septiembre de 2026 OS3 se ofrece como una plataforma de agentes accesible sin comprar el dispositivo. El r1 es uno de sus canales, junto con la web, la aplicación de escritorio y los canales de mensajería compatibles.
+
+### 🟠 Capacidades y requisitos
+- Consultas mediante voz y texto; traducción y análisis visual.
+- Grabaciones, efectos de cámara y personalización.
+- Tareas mediante aplicaciones, skills y ordenadores conectados con permisos.
+
+La conectividad y la cuenta son esenciales para las funciones en la nube. El hardware no es un teléfono completo ni un ordenador que ejecute todos los modelos localmente. Las prestaciones pueden depender de la versión y configuración.
+
+## Impacto en la vida diaria
+
+El interés está en reducir los pasos entre una intención y un resultado: capturar una idea, consultar información visual o preparar trabajo en un ordenador. La respuesta no garantiza exactitud ni ejecución exitosa; conviene revisar los resultados.
+
+El asistente clásico sigue disponible mediante Retro Mode. El uso alojado de OS3 tiene límites y tarifas; también existe una modalidad de modelo propio.
+
+## 🟠 Fuentes oficiales
+
+- [Presentación de 2024](https://www.rabbit.tech/newsroom/introducing-r1)
+- [Lanzamiento OS3](https://www.rabbit.tech/newsroom/rabbitos-3-launch)
+- [Guía de usuario](https://www.rabbit.tech/r1-user-guide)
+- [Precios](https://www.rabbit.tech/pricing)

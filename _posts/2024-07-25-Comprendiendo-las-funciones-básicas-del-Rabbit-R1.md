@@ -2,26 +2,35 @@
 tags: ["Introducción y Conceptos Básicos"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-El Rabbit R1 es un dispositivo innovador diseñado para facilitar diversas tareas cotidianas. A continuación, se describen algunas de sus funciones básicas, ideales para nuevos usuarios que desean familiarizarse con el dispositivo y sus capacidades.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
 
-1. **Encendido y Apagado**: El Rabbit R1 se enciende y apaga mediante un botón ubicado en la parte superior del dispositivo. Mantén presionado el botón durante tres segundos para encenderlo o apagarlo.
+## 🟠 Controles del dispositivo
+El botón lateral sirve para hablar; la pantalla táctil y la rueda permiten navegar. Desliza desde arriba para ver controles rápidos de pantalla, sonido, cámara y teclado.
 
-2. **Conexión a Internet**: El dispositivo se conecta a Internet a través de Wi-Fi. Para configurar la conexión, ve a la sección de ajustes y selecciona la red Wi-Fi deseada. Ingresa la contraseña si es necesario.
+## 🟠 Funciones principales
+- **Consultas:** mantén el botón pulsado y formula una petición.
+- **Visión:** abre la cámara para analizar o traducir contenido visible.
+- **Traducción bidireccional:** selecciona dos idiomas en la tarjeta de traducción.
+- **Grabación:** abre Recorder, inicia la grabación y detenla para guardarla; respeta la privacidad de los presentes.
+- **Alarmas y recordatorios:** solicita una hora o intervalo y verifica la configuración.
+- **Personalización:** Magic Camera, Magic Voice y Magic Interface.
 
-3. **Control por Voz**: El Rabbit R1 cuenta con un sistema de control por voz que permite realizar diversas acciones mediante comandos de voz. Simplemente di "Hola Rabbit" seguido del comando deseado.
+## 🟠 Funciones de OS3
+El r1 puede consultar el mismo contexto de trabajo que otros canales de OS3. Las tareas sobre equipos y aplicaciones requieren configuración y permisos. Para usar el asistente clásico, activa Retro Mode en Settings → r1 desde OS3.
 
-4. **Reproducción de Música**: Puedes reproducir música en el Rabbit R1 conectándolo a tu cuenta de streaming favorita. Utiliza el control por voz para seleccionar canciones, artistas o listas de reproducción.
+## 🟠 Antes de empezar
+Necesitas una cuenta vinculada y conectividad para la mayoría de funciones de IA. Mantén el firmware actualizado, revisa los límites del modelo y consulta los servicios soportados; Spotify ya no es una integración nativa. No consideres las respuestas como instrucciones infalibles.
 
-5. **Asistente Personal**: El Rabbit R1 actúa como un asistente personal, ayudándote a gestionar tu agenda, recordatorios y tareas. Puedes agregar eventos al calendario, establecer alarmas y recibir notificaciones.
+## 🟠 Fuentes y referencias
 
-6. **Control de Dispositivos Inteligentes**: El Rabbit R1 es compatible con una amplia gama de dispositivos inteligentes para el hogar. Puedes controlar luces, termostatos, cámaras de seguridad y más, todo a través de comandos de voz.
-
-7. **Navegación por Internet**: El dispositivo permite navegar por Internet utilizando su navegador integrado. Puedes buscar información, visitar sitios web y realizar compras en línea.
-
-8. **Actualizaciones de Software**: El Rabbit R1 recibe actualizaciones de software periódicas para mejorar su rendimiento y agregar nuevas funciones. Asegúrate de mantener el dispositivo actualizado para disfrutar de la mejor experiencia.
-
-Estas son solo algunas de las funciones básicas del Rabbit R1. A medida que te familiarices con el dispositivo, descubrirás muchas más capacidades y características que harán tu vida más fácil y conveniente.
+- [Guía de usuario](https://www.rabbit.tech/r1-user-guide)
+- [Funciones](https://www.rabbit.tech/support/article/rabbit-r1-features)
+- [Traducción](https://www.rabbit.tech/support/article/rabbit-language-translation)
+- [Grabadora](https://www.rabbit.tech/support/article/rabbit-r1-voice-recorder)
+- [Ajustes](https://www.rabbit.tech/support/article/rabbit-r1-settings)
+- [Retro Mode](https://www.rabbit.tech/support/article/rabbit-r1-retro-mode)
+- [Spotify](https://www.rabbit.tech/support/article/rabbit-r1-spotify)

@@ -2,60 +2,41 @@
 tags: ["Aplicaciones y Usos"]
 ---
 
-created on <a href="https://community.rabbit.tech/u/afaces"> 
+Autoría original (2024): creado en <a href="https://community.rabbit.tech/u/afaces"> 
     <img src="/assets/images/r1.png" alt="Axel's r1" width="16" height="16">
 </a> <a href="https://community.rabbit.tech/u/afaces">Axel's r1</a>
 
-### Configuración de Aplicaciones en el Rabbit R1: ¿Qué Opciones Existen?
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. La firma anterior identifica la versión original.*
 
-El Rabbit R1 es un dispositivo versátil que permite la integración y configuración de diversas aplicaciones para maximizar su utilidad en diferentes escenarios. A continuación, se detallan los pasos para configurar algunas de las aplicaciones más populares en el Rabbit R1.
+Las integraciones de 2024 no deben confundirse con las aplicaciones conectadas de OS3. La disponibilidad cambia según servicio, región y versión.
 
-#### 1. 🟠 Spotify
-Para configurar Spotify en el Rabbit R1, sigue estos pasos:
-1. **Activar el dispositivo**: Enciende tu Rabbit R1 y asegúrate de que esté conectado a internet.
-2. **Acceder a la configuración**: Navega a través del menú utilizando la rueda de desplazamiento y selecciona la opción de aplicaciones.
-3. **Seleccionar Spotify**: Busca y selecciona Spotify en la lista de aplicaciones disponibles.
-4. **Iniciar sesión**: Ingresa tus credenciales de Spotify para vincular tu cuenta.
-5. **Configuración adicional**: Ajusta las preferencias de reproducción y calidad de audio según tus necesidades.
+## 🟠 Estado de las aplicaciones originales
 
-#### 2. 🟠 Apple Music
-Para configurar Apple Music en el Rabbit R1:
-1. **Activar el dispositivo**: Enciende tu Rabbit R1 y asegúrate de que esté conectado a internet.
-2. **Acceder a la configuración**: Navega a través del menú utilizando la rueda de desplazamiento y selecciona la opción de aplicaciones.
-3. **Seleccionar Apple Music**: Busca y selecciona Apple Music en la lista de aplicaciones disponibles.
-4. **Iniciar sesión**: Ingresa tus credenciales de Apple Music para vincular tu cuenta.
-5. **Configuración adicional**: Ajusta las preferencias de reproducción y calidad de audio según tus necesidades.
+| Servicio | Situación a fecha de revisión |
+|---|---|
+| Spotify | Integración nativa retirada oficialmente; no se puede volver a vincular. |
+| Apple Music | Aparece en el historial de actualizaciones; comprobar disponibilidad efectiva y requisitos en la cuenta. |
+| Uber y DoorDash | Integraciones históricas; no se confirma un flujo nativo vigente. |
+| Midjourney y Suno | Integraciones históricas; no se confirma que el procedimiento de 2024 siga disponible. |
 
-#### 3. 🟠 Uber
-Para configurar Uber en el Rabbit R1:
-1. **Activar el dispositivo**: Enciende tu Rabbit R1 y asegúrate de que esté conectado a internet.
-2. **Acceder a la configuración**: Navega a través del menú utilizando la rueda de desplazamiento y selecciona la opción de aplicaciones.
-3. **Seleccionar Uber**: Busca y selecciona Uber en la lista de aplicaciones disponibles.
-4. **Iniciar sesión**: Ingresa tus credenciales de Uber para vincular tu cuenta.
-5. **Configuración adicional**: Ajusta las preferencias de ubicación y métodos de pago según tus necesidades.
+No uses enlaces de Rabbithole ni introduzcas credenciales en formularios no verificados.
 
-#### 4. 🟠 DoorDash
-Para configurar DoorDash en el Rabbit R1:
-1. **Activar el dispositivo**: Enciende tu Rabbit R1 y asegúrate de que esté conectado a internet.
-2. **Acceder a la configuración**: Navega a través del menú utilizando la rueda de desplazamiento y selecciona la opción de aplicaciones.
-3. **Seleccionar DoorDash**: Busca y selecciona DoorDash en la lista de aplicaciones disponibles.
-4. **Iniciar sesión**: Ingresa tus credenciales de DoorDash para vincular tu cuenta.
-5. **Configuración adicional**: Ajusta las preferencias de entrega y métodos de pago según tus necesidades.
+## 🟠 Aplicaciones conectadas en OS3 (beta)
+1. Accede a [OS3](https://os3.rabbit.tech/) e instala Rabbit Agent en un ordenador de confianza siguiendo la guía oficial.
+2. En Settings → Connected apps selecciona el equipo donde se ejecutará la aplicación.
+3. Busca el servicio y selecciona Connect; completa la autenticación o introduce la clave solo en el campo previsto.
+4. Comprueba el estado de la conexión y ajusta Settings → Permissions.
+5. Prueba primero una petición de lectura.
 
-#### 5. 🟠 MidJourney
-Para configurar MidJourney en el Rabbit R1:
-1. **Activar el dispositivo**: Enciende tu Rabbit R1 y asegúrate de que esté conectado a internet.
-2. **Acceder a la configuración**: Navega a través del menú utilizando la rueda de desplazamiento y selecciona la opción de aplicaciones.
-3. **Seleccionar MidJourney**: Busca y selecciona MidJourney en la lista de aplicaciones disponibles.
-4. **Iniciar sesión**: Ingresa tus credenciales de MidJourney para vincular tu cuenta.
-5. **Configuración adicional**: Ajusta las preferencias de generación de imágenes y otros parámetros según tus necesidades.
+Ejemplos documentados son GitHub, Notion, Linear y Airtable. Si una aplicación no aparece, la opción de añadir una propia acepta una dirección HTTPS o un programa local compatible; no instales código desconocido. Mantén el ordenador encendido y conectado.
 
-#### 6. 🟠 Suno
-Para configurar Suno en el Rabbit R1:
-1. **Activar el dispositivo**: Enciende tu Rabbit R1 y asegúrate de que esté conectado a internet.
-2. **Acceder a la configuración**: Navega a través del menú utilizando la rueda de desplazamiento y selecciona la opción de aplicaciones.
-3. **Seleccionar Suno**: Busca y selecciona Suno en la lista de aplicaciones disponibles.
-4. **Iniciar sesión**: Ingresa tus credenciales de Suno para vincular tu cuenta.
-5. **Configuración adicional**: Ajusta las preferencias de generación de música y otros parámetros según tus necesidades.
+## 🟠 ¿Y si no existe integración directa?
+DLAM puede actuar sobre una interfaz con autorización, pero no garantiza el funcionamiento de cualquier servicio. Revisa siempre importes, destinatarios y acciones irreversibles antes de ejecutarlas.
 
-Estas configuraciones te permitirán aprovechar al máximo las capacidades del Rabbit R1 en diferentes escenarios, desde escuchar música hasta pedir un viaje o una comida.
+## 🟠 Fuentes oficiales
+
+- [Spotify](https://www.rabbit.tech/support/article/rabbit-r1-spotify)
+- [Historial de actualizaciones](https://www.rabbit.tech/updates)
+- [Connected apps](https://www.rabbit.tech/support/article/os3-connected-apps)
+- [Rabbit Agent](https://www.rabbit.tech/support/article/rabbit-agent)
+- [Funciones del r1](https://www.rabbit.tech/support/article/rabbit-r1-features)
