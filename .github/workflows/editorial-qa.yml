@@ -158,7 +158,7 @@ jobs:
                   for i,f in enumerate(files):
                       response=page.goto("http://127.0.0.1:8765/"+quote(f),wait_until="domcontentloaded")
                       page.wait_for_timeout(200)
-                      metrics=page.evaluate("""() => ({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,title:document.title,headings:document.querySelectorAll('h1').length,body:document.body.innerText.length})""")
+                      metrics=page.evaluate("""() => ({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,title:document.title,headings:document.querySelectorAll('h1').length,body:document.body.innerText.length,overflow:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>document.documentElement.clientWidth+2&&e.getBoundingClientRect().width>0).slice(0,10).map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right)}))})""")
                       shot=out / f"{size[0]}-{i}.png"
                       page.screenshot(path=str(shot),animations="disabled")
                       checks.append({"file":f,"viewport":size[0],"status":response.status if response else None,"metrics":metrics,"screenshot":str(shot)})
