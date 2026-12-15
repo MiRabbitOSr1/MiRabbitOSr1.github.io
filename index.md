@@ -3,28 +3,21 @@ layout: page
 ---
 
 <style>
-  .flex-container {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    max-width: 100%;
-  }
-  .flex-child {
-    flex: 1 1 0;
-    min-width: 0;
-    max-width: 100%;
-    margin: 10px;
-    display: flex;
-    justify-content: center;
-  }
-  .flex-child a {
+  .rabbit-home-media {
     display: block;
+    box-sizing: border-box;
     width: 100%;
-    min-width: 0;
+    max-width: 100%;
+    margin: 10px auto;
+    padding: 0 10px;
     text-align: center;
   }
-  .flex-child video {
+  .rabbit-home-media a {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+  }
+  .rabbit-home-media video {
     display: block;
     width: 40%;
     max-width: 100%;
@@ -37,23 +30,18 @@ layout: page
     height: auto;
   }
   @media (max-width: 768px) {
-    .flex-child {
-      flex: 1 1 100%;
-    }
-    .flex-child video {
+    .rabbit-home-media video {
       width: 60%;
     }
   }
 </style>
 
-<div class="flex-container">
-  <div class="flex-child">
-    <a href="https://forum.rabbitcommunity.tech/t/r1-en-espana/9110">
-      <video autoplay loop muted playsinline>
-        <source src="{{ '/assets/videos/rabbit-idle.mp4' | relative_url }}" type="video/mp4">
-      </video>
-    </a>
-  </div>
+<div class="rabbit-home-media">
+  <a href="https://forum.rabbitcommunity.tech/t/r1-en-espana/9110">
+    <video autoplay loop muted playsinline>
+      <source src="{{ '/assets/videos/rabbit-idle.mp4' | relative_url }}" type="video/mp4">
+    </video>
+  </a>
 </div>
 
 <br/>
