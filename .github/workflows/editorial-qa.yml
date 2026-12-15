@@ -1,0 +1,77 @@
+name: Editorial QA (isolated)
+on:
+  push:
+    branches:
+      - qa/editorial-integration-2026
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+      - name: Build without deployment
+        run: bundle exec jekyll build --destination _site
+      - name: Verify the 93 posts and rendered destinations
+        run: |
+          bundle exec ruby -rjekyll -e '
+            site = Jekyll::Site.new(Jekyll.configuration({"source"=>Dir.pwd, "destination"=>File.join(Dir.pwd,"_site")}))
+            site.read
+            docs = site.posts.docs
+            abort "Expected 93 posts, got #{docs.size}" unless docs.size == 93
+            urls = docs.map(&:url)
+            abort "Duplicate URLs" unless urls.uniq.size == docs.size
+            missing = docs.reject { |doc| File.file?(doc.destination(site.dest)) }
+            abort "Missing output: #{missing.map(&:path)}" unless missing.empty?
+            File.write("editorial-urls.txt", docs.map { |doc| doc.destination(site.dest) }.join("\n"))
+            puts "93 posts and unique rendered URLs verified"
+          '
+      - name: Extract and probe public reference links
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, json, pathlib, urllib.parse, urllib.request, urllib.error
+          from html.parser import HTMLParser
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.urls = set()
+              def handle_starttag(self, tag, attrs):
+                  if tag == "a":
+                      href = dict(attrs).get("href", "")
+                      p = urllib.parse.urlsplit(href)
+                      if p.scheme in ("https", "http") and p.hostname and p.hostname not in ("localhost", "127.0.0.1") and not p.hostname.endswith("example.com"):
+                          self.urls.add(href.split("#",1)[0])
+          links = Links()
+          for f in pathlib.Path("editorial-urls.txt").read_text().splitlines():
+              links.feed(pathlib.Path(f).read_text(encoding="utf-8"))
+          def probe(url):
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent":"MiRabbitOSr1 editorial QA (public link check)"}, method="GET")
+                  with urllib.request.urlopen(req,timeout=12) as res:
+                      return {"url":url,"status":res.status,"final":res.geturl()}
+              except urllib.error.HTTPError as e:
+                  return {"url":url,"status":e.code,"final":e.geturl()}
+              except Exception as e:
+                  return {"url":url,"status":None,"error":str(e)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+              result = list(pool.map(probe,sorted(links.urls)))
+          pathlib.Path("editorial-link-report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print("Unique public rendered links:",len(result))
+          for r in result:
+              if r["status"] is None or r["status"] >= 400:
+                  print(json.dumps(r,ensure_ascii=False))
+          print("HTTP 404/410:",sum(r["status"] in (404,410) for r in result))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-qa-report
+          path: |
+            editorial-urls.txt
+            editorial-link-report.json
+          if-no-files-found: warn
