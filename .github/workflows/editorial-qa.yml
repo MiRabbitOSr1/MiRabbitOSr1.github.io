@@ -28,6 +28,7 @@ jobs:
             - editorial-link-report.json
           YAML
       - name: Build without deployment
+        id: build
         run: bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/editorial-qa.yml" --destination _site
       - name: Verify the 93 posts and rendered destinations
         run: |
@@ -74,6 +75,12 @@ jobs:
           pathlib.Path("editorial-urls.txt").write_text("\n".join(str(f) for f in sorted(paths)), encoding="utf-8")
           print("PASS: 93 source posts, 93 matching HTML files, 93 unique destinations, all linked in archive")
           PY
+      - name: Verify absence of analytics scripts
+        run: |
+          if grep -rilE 'googletagmanager\.com/gtag|gtag\([[:space:]]*["\x27]config' _site --include='*.html'; then
+            echo "Unexpected analytics loader in generated pages"
+            exit 1
+          fi
       - name: Validate internal links and static resources
         run: |
           python3 - <<'PY'
@@ -122,6 +129,7 @@ jobs:
           if failures: raise SystemExit("Internal link validation failed")
           PY
       - name: Browser layout smoke test (desktop and mobile)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           python3 -m pip install playwright
           python3 -m playwright install --with-deps chromium
@@ -162,6 +170,7 @@ jobs:
           if failures: raise SystemExit(f"Browser smoke test: {len(failures)} failures")
           PY
       - name: Extract and probe public reference links
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           python3 - <<'PY'
           import concurrent.futures, json, pathlib, urllib.parse, urllib.request, urllib.error

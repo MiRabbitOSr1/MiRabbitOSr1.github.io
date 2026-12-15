@@ -62,7 +62,7 @@ Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user
     ```
 6. **Crea un Pull Request**: Ve al repositorio original y verás un aviso para crear un pull request desde tu nueva rama. Sigue las instrucciones para abrir un pull request.
 
-### 🟠 Nombrar Nuevos Archivos
+### Crear Nuevos Archivos
 
 Cuando crees nuevos archivos, usa la siguiente convención de nombres para incluir la fecha y un título descriptivo:
 ```plaintext
