@@ -74,6 +74,93 @@ jobs:
           pathlib.Path("editorial-urls.txt").write_text("\n".join(str(f) for f in sorted(paths)), encoding="utf-8")
           print("PASS: 93 source posts, 93 matching HTML files, 93 unique destinations, all linked in archive")
           PY
+      - name: Validate internal links and static resources
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, urllib.parse
+          from html.parser import HTMLParser
+          root = pathlib.Path("_site")
+          host = "mirabbitosr1.github.io"
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.refs = set()
+                  self.ids = set()
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if a.get("id"): self.ids.add(a["id"])
+                  if tag == "a" and a.get("name"): self.ids.add(a["name"])
+                  for key in ("href", "src", "poster"):
+                      if a.get(key) and tag in ("a","img","link","script","source","video","audio","iframe"):
+                          self.refs.add((tag,key,a[key]))
+          pages = {}
+          for f in root.rglob("*.html"):
+              p = Page()
+              p.feed(f.read_text(encoding="utf-8"))
+              pages[f] = p
+          failures = []
+          count = 0
+          for f,p in pages.items():
+              url = "https://" + host + "/" + urllib.parse.quote(f.relative_to(root).as_posix())
+              for tag,key,ref in sorted(p.refs):
+                  dest = urllib.parse.urlsplit(urllib.parse.urljoin(url,ref))
+                  if dest.scheme not in ("http","https") or dest.hostname != host: continue
+                  count += 1
+                  raw = urllib.parse.unquote(dest.path)
+                  candidate = root / raw.lstrip("/")
+                  options = [candidate, candidate / "index.html"]
+                  if not candidate.suffix: options.append(candidate.with_suffix(".html"))
+                  target = next((v for v in options if v.is_file()), None)
+                  if target is None:
+                      failures.append({"source":str(f),"tag":tag,"ref":ref,"error":"missing file"})
+                  elif dest.fragment and target in pages and urllib.parse.unquote(dest.fragment) not in pages[target].ids:
+                      failures.append({"source":str(f),"tag":tag,"ref":ref,"error":"missing anchor"})
+          result = {"pages":len(pages),"references":count,"failures":failures}
+          pathlib.Path("editorial-internal-report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
+          print("Internal HTML pages:",len(pages),"references:",count,"failures:",len(failures))
+          for failure in failures[:100]: print(json.dumps(failure,ensure_ascii=False))
+          if failures: raise SystemExit("Internal link validation failed")
+          PY
+      - name: Browser layout smoke test (desktop and mobile)
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site > /tmp/editorial-http.log 2>&1 &
+          python3 - <<'PY'
+          import json, pathlib
+          from playwright.sync_api import sync_playwright
+          from urllib.parse import quote
+          paths = pathlib.Path("editorial-urls.txt").read_text().splitlines()
+          files = ["index.html","archivo.html"]
+          for term in ("Guía-completa","Creations-desarrollo","Recopilatorio-anual","Guía-para-Añadir","Cuánto-cuesta"):
+              candidates = [p for p in paths if term.casefold() in p.casefold()]
+              if candidates: files.append(pathlib.Path(candidates[0]).relative_to("_site").as_posix())
+          if len(files) < 5:
+              files += [pathlib.Path(p).relative_to("_site").as_posix() for p in paths[::23]]
+          files = list(dict.fromkeys(files))
+          out = pathlib.Path("editorial-screenshots")
+          out.mkdir(exist_ok=True)
+          checks=[]
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for size in [(1440,900),(390,844)]:
+                  ctx=browser.new_context(viewport={"width":size[0],"height":size[1]},device_scale_factor=1)
+                  ctx.route("**/*",lambda route: route.continue_() if route.request.url.startswith("http://127.0.0.1:8765/") else route.abort())
+                  page=ctx.new_page()
+                  for i,f in enumerate(files):
+                      response=page.goto("http://127.0.0.1:8765/"+quote(f),wait_until="domcontentloaded")
+                      page.wait_for_timeout(200)
+                      metrics=page.evaluate("""() => ({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,title:document.title,headings:document.querySelectorAll('h1').length,body:document.body.innerText.length})""")
+                      shot=out / f"{size[0]}-{i}.png"
+                      page.screenshot(path=str(shot),animations="disabled")
+                      checks.append({"file":f,"viewport":size[0],"status":response.status if response else None,"metrics":metrics,"screenshot":str(shot)})
+                  ctx.close()
+              browser.close()
+          pathlib.Path("editorial-browser-report.json").write_text(json.dumps(checks,ensure_ascii=False,indent=2))
+          for c in checks: print(json.dumps(c,ensure_ascii=False))
+          failures=[c for c in checks if c["status"]!=200 or c["metrics"]["scrollWidth"]>c["metrics"]["width"]+2 or not c["metrics"]["body"]]
+          if failures: raise SystemExit(f"Browser smoke test: {len(failures)} failures")
+          PY
       - name: Extract and probe public reference links
         run: |
           python3 - <<'PY'
@@ -122,4 +209,7 @@ jobs:
           path: |
             editorial-urls.txt
             editorial-link-report.json
+            editorial-internal-report.json
+            editorial-browser-report.json
+            editorial-screenshots/
           if-no-files-found: warn
