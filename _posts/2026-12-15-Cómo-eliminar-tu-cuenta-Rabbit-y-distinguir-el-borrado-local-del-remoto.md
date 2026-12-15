@@ -38,7 +38,7 @@ La operación no elimina la información del servicio remoto. Es adecuada para p
 
 ## 🟠 Eliminar los datos conservando la cuenta
 
-En [OS3](https://os3.rabbit.tech/) → Settings → Account, selecciona Delete all your data. Consulta el aviso vigente antes de confirmar. La política de privacidad incluye en este borrado las conversaciones, memoria, personalidad, Skills, programaciones, asociaciones de equipos, claves guardadas y datos del r1.
+La política de privacidad (sección 12) documenta esta opción en Settings → Account de [OS3](https://os3.rabbit.tech/), aunque la guía de soporte de eliminación describe principalmente el cierre de cuenta. Comprueba que Delete all your data aparece en tu interfaz y consulta el aviso antes de confirmar; no selecciones Delete account como sustituto si quieres conservarla. La política de privacidad incluye en este borrado las conversaciones, memoria, personalidad, Skills, programaciones, asociaciones de equipos, claves guardadas y datos del r1.
 
 La cuenta permanece disponible para comenzar de nuevo. No es una simple limpieza de historial y no se puede deshacer.
 

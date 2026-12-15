@@ -63,6 +63,6 @@ La importancia de este hito está en el cambio de alcance: intentar generalizar 
 - [Artículo de ingeniería del 1 de octubre](https://hole.rabbit.tech/blog/a-peek-into-rabbit-s-progress-with-LAM-playground)
 - [Anuncio de Teach Mode](https://www.rabbit.tech/newsroom/teach-mode-beta)
 - [Android Agent](https://dlam.rabbit.tech/blog/first-look-at-rabbits-Android-agent)
-- [Portal Rabbithole histórico](https://www.rabbit.tech/rabbithole)
+- [Archivo de notas de 2024](https://forum.rabbitcommunity.tech/t/r1-rabbitos-release-notes-2024-archive/14639)
 - [Historial](https://www.rabbit.tech/updates)
 - [OS3](https://www.rabbit.tech/newsroom/rabbitos-3-launch)

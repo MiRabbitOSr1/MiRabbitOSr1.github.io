@@ -18,11 +18,17 @@ Este recopilatorio sitúa los hitos de 2024 en orden cronológico. Resume las pr
 | 18 de enero | Colaboración con Perplexity para consultas de actualidad. |
 | 23 de abril | Primeras entregas a usuarios estadounidenses. |
 | 30 de abril | Primera actualización, con cambios de autonomía, conectividad y grabación. |
+| 22–23 de mayo | Wolfram Alpha; búsqueda con imágenes y mejoras de Vision. |
 | 30 de mayo | Magic Camera y conexión de Apple Music. |
+| 13 de junio | Selección explícita de Wolfram o Perplexity y controles musicales por voz. |
+| 20 de junio | Recuperación de entradas del Journal y soporte de portales cautivos. |
 | 11 de julio | Beta rabbit para consultas más complejas y restablecimiento local. |
 | Junio–julio | Investigación de exposición de claves y publicación del ensayo de seguridad. |
+| 1 de agosto | Vision en beta rabbit. |
+| 8 de agosto | Alarmas, temporizadores y redes ocultas. |
 | 13 de agosto | Expansión de ventas a la UE y Reino Unido. |
 | 1 de octubre | Lanzamiento experimental de LAM Playground. |
+| 17–18 de octubre | Recordatorios y corrección de un fallo de la primera OTA. |
 | 14–19 de noviembre | Interfaz generativa y navegación con rueda. |
 | 21 de noviembre | Beta abierta de Teach Mode. |
 | 26 de noviembre | Ajuste del apagado automático de pantalla y correcciones. |

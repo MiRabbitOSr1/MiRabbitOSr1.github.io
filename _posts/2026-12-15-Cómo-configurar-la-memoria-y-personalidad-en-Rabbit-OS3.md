@@ -48,7 +48,7 @@ Con Retro Mode activo, puedes pedir al asistente que recuerde un dato y consulta
 
 ## 🟠 Privacidad y eliminación
 
-No guardes contraseñas, números de tarjetas ni secretos. Borrar la conversación del dashboard no elimina necesariamente las memorias. La guía de Rabbit indica que cerrar la cuenta es la vía para eliminar todo lo que OS3 conserva sobre ti, incluida su memoria; consulta también las opciones de eliminación de datos y la política aplicable antes de tomar una decisión irreversible.
+No guardes contraseñas, números de tarjetas ni secretos. Borrar la conversación del dashboard no elimina necesariamente las memorias. La guía de memoria remite al cierre de cuenta, pero la política de privacidad vigente (sección 12) también contempla Delete all your data para borrar memoria, conversaciones, personalidad y otros datos sin cerrar la cuenta. La operación es irreversible y tiene un alcance mayor que borrar un recuerdo; comprueba el aviso que muestra la interfaz antes de confirmar.
 
 Reiniciar, desvincular o restablecer el r1 no borra por sí solo las memorias asociadas a tu cuenta. Exporta primero aquello que quieras conservar.
 

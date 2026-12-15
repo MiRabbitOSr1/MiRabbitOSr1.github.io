@@ -25,7 +25,6 @@ Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user
 3. [Crear Nuevos Archivos](#crear-nuevos-archivos)
 4. [Flujo de Trabajo Clásico de GitHub](#flujo-de-trabajo-clásico-de-github)
 5. [Abrir Problemas (Issues)](#abrir-problemas-issues)
-6. [Contacto](#contacto)
 
 ## Introducción
 
@@ -51,7 +50,7 @@ Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user
 2. **Haz Tus Cambios**: Agrega o modifica archivos en el repositorio.
 3. **Añade los Cambios al Área de Staging**: Una vez que hayas hecho tus cambios, agrégales al área de staging:
     ```powershell
-    git add .
+    git add _posts/archivo-que-has-editado.md
     ```
 4. **Haz un Commit de Tus Cambios**: Comenta tus cambios con un mensaje descriptivo:
     ```powershell

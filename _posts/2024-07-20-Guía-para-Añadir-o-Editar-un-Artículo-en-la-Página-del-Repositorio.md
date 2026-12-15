@@ -55,7 +55,7 @@ Para añadir un nuevo artículo, sigue estos pasos:
 2. **Añade el Contenido del Artículo**: Abre el archivo nuevo en tu editor de texto y añade la categoría o categorías del artículo siguiendo el formato de Markdown. Asegúrate de incluir un encabezado adecuado y el contenido necesario. Por ejemplo:
     ```plaintext
     ---
-    tags: ["Actualizaciones y Mejoras", "Rabbit R1"]
+    tags: ["Actualizaciones y Mejoras"]
     ---
 
     # Actualizaciones y mejoras de software en Rabbit R1
@@ -99,7 +99,7 @@ created on <a href="https://forum.rabbitcommunity.tech/u/afaces">
 
 ### 🟠 Personalización de Firmas
 
-Los usuarios pueden personalizar estas firmas para mejorar la transparencia y la distribución de la información. Esto es especialmente importante para advertir al lector sobre la participación de la IA en la creación del contenido. Para personalizar la firma:
+Los ejemplos de nombres, perfiles y avatares son ilustrativos y deben sustituirse por referencias reales. Los usuarios pueden personalizar estas firmas para mejorar la transparencia y la distribución de la información. Esto es especialmente importante para advertir al lector sobre la participación de la IA en la creación del contenido. Para personalizar la firma:
 
 1. **Cambia el Nombre de Usuario y Enlaces**: Sustituye `afaces` y los enlaces asociados por tu propio nombre de usuario y los enlaces a tu perfil.
 2. **Actualiza las Imágenes**: Si tienes una imagen personalizada para tu avatar o para la IA, cambia la URL de la imagen a la de tu elección.
@@ -180,7 +180,7 @@ Aquí te explicamos cómo hacerlo utilizando Jekyll:
 
 #### En macOS
 
-1. **Instala Homebrew** si aún no lo has hecho:
+1. **Instala Homebrew** si aún no lo has hecho (consulta https://brew.sh/ y revisa el script antes de ejecutarlo):
     ```plaintext
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     ```
@@ -192,15 +192,15 @@ Aquí te explicamos cómo hacerlo utilizando Jekyll:
 
 3. **Configura tu shell** para utilizar la versión de Ruby instalada por Homebrew:
     ```plaintext
-    echo 'export PATH="/usr/local/opt/ruby/bin:$PATH"' >> ~/.bash_profile # O ~/.zshrc si usas zsh
+    export PATH="$(brew --prefix ruby)/bin:$PATH" # Añade a la configuración de tu shell si procede
     ```
 
 4. **Instala Jekyll y Bundler**:
     ```plaintext
-    gem install jekyll bundler
+    gem install bundler
     ```
 
-#### En GNU/Linux
+#### En GNU/Linux (ejemplo Debian/Ubuntu)
 
 1. **Instala las dependencias necesarias**:
     ```plaintext
@@ -218,7 +218,7 @@ Aquí te explicamos cómo hacerlo utilizando Jekyll:
 
 3. **Instala Jekyll y Bundler**:
     ```plaintext
-    gem install jekyll bundler
+    gem install bundler
     ```
 
 #### En Windows
@@ -229,7 +229,7 @@ Aquí te explicamos cómo hacerlo utilizando Jekyll:
 
 2. **Instala Jekyll y Bundler**:
     ```plaintext
-    gem install jekyll bundler
+    gem install bundler
     ```
 
 ### 🟠 Preparar y comprobar Jekyll
@@ -254,10 +254,10 @@ Es crucial mantener la seguridad de tu proyecto evitando subir información sens
     node_modules/
     .DS_Store
     ```
-    Esto asegura que tu archivo `.env` nunca se suba accidentalmente a tu repositorio.
+    Esto evita que Git añada un `.env` no rastreado por defecto. No protege los archivos ya versionados ni impide una adición forzada; si se expuso un secreto, revócalo inmediatamente.
 
 2. **Añade y Commitea el .gitignore**:
     ```plaintext
     git add .gitignore
-    git commit -am "Añadir .gitignore para evitar subir información sensible"
+    git commit -m "Añadir .gitignore para evitar subir información sensible"
     ```

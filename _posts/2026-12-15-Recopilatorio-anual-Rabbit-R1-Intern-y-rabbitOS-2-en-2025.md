@@ -21,6 +21,7 @@ En 2025 Rabbit amplió la experiencia del r1 y lanzó un servicio de agentes ind
 | 20 de marzo | Developer Mode. |
 | 2 de abril | Prueba inicial gratuita de rabbitOS Intern. |
 | 18 de abril | Dos distinciones Red Dot. |
+| 1 de mayo | Renovación de Magic Camera y Freestyle. |
 | 16 de mayo | Memoria y procedimientos personalizados. |
 | 13 de junio | Lanzamiento comercial independiente de Intern. |
 | 8 de septiembre | rabbitOS 2 y Creations. |
