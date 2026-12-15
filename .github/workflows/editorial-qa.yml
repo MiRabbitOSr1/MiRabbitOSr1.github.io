@@ -159,6 +159,13 @@ jobs:
                       response=page.goto("http://127.0.0.1:8765/"+quote(f),wait_until="domcontentloaded")
                       page.wait_for_timeout(200)
                       metrics=page.evaluate("""() => ({width:document.documentElement.clientWidth,scrollWidth:document.documentElement.scrollWidth,title:document.title,headings:document.querySelectorAll('h1').length,body:document.body.innerText.length,overflow:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>document.documentElement.clientWidth+2&&e.getBoundingClientRect().width>0).slice(0,10).map(e=>({tag:e.tagName,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right)}))})""")
+                      metrics["textContrast"] = page.evaluate("""() => {
+                        const el=document.querySelector('.page-content p')||document.body;
+                        const rgb=s=>(s.match(/[\\d.]+/g)||[]).slice(0,3).map(Number);
+                        const lum=a=>a.map(v=>v/255).map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
+                        const f=lum(rgb(getComputedStyle(el).color)), b=lum(rgb(getComputedStyle(document.body).backgroundColor));
+                        return (Math.max(f,b)+.05)/(Math.min(f,b)+.05);
+                      }""")
                       shot=out / f"{size[0]}-{i}.png"
                       page.screenshot(path=str(shot),animations="disabled")
                       checks.append({"file":f,"viewport":size[0],"status":response.status if response else None,"metrics":metrics,"screenshot":str(shot)})
@@ -166,7 +173,7 @@ jobs:
               browser.close()
           pathlib.Path("editorial-browser-report.json").write_text(json.dumps(checks,ensure_ascii=False,indent=2))
           for c in checks: print(json.dumps(c,ensure_ascii=False))
-          failures=[c for c in checks if c["status"]!=200 or c["metrics"]["scrollWidth"]>c["metrics"]["width"]+2 or not c["metrics"]["body"]]
+          failures=[c for c in checks if c["status"]!=200 or c["metrics"]["scrollWidth"]>c["metrics"]["width"]+2 or not c["metrics"]["body"] or c["metrics"]["textContrast"] < 4.5]
           if failures: raise SystemExit(f"Browser smoke test: {len(failures)} failures")
           PY
       - name: Extract and probe public reference links
