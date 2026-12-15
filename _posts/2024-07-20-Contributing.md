@@ -2,7 +2,18 @@
 tags: ["Comunidad y Contribuciones"]
 ---
 
-Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
+
+## 🟠 Estándar de revisión editorial (2026)
+
+- Conserva las rutas, fechas originales y tags existentes al editar. Para nuevas publicaciones utiliza la fecha real de publicación y separa la fecha del acontecimiento.
+- Distingue la autoría original de las revisiones asistidas por IA; no atribuyas a r1 un texto generado por otro modelo.
+- Añade fecha de verificación, fuentes primarias y requisitos. Diferencia anuncio, disponibilidad, prueba documental y prueba física.
+- En instrucciones históricas, señala las funciones retiradas, los costes vigentes y los límites. No publiques credenciales.
+- Trabaja en una rama temática y abre PR hacia main. Revisa el diff, comprueba los enlaces y ejecuta la compilación local con `bundle exec jekyll build` antes de fusionar. No cambies el Gemfile ni las dependencias solo para editar un artículo.
+- [Contribuciones](https://github.com/MiRabbitOSr1/MiRabbitOSr1.github.io/blob/main/CONTRIBUTING.md) · [Soporte oficial](https://www.rabbit.tech/support) · [Notas oficiales](https://www.rabbit.tech/updates).
 
 # Contribuyendo a MiRabbitOSr1.github.io
 
@@ -14,7 +25,6 @@ Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.r
 3. [Crear Nuevos Archivos](#crear-nuevos-archivos)
 4. [Flujo de Trabajo Clásico de GitHub](#flujo-de-trabajo-clásico-de-github)
 5. [Abrir Problemas (Issues)](#abrir-problemas-issues)
-6. [Contacto](#contacto)
 
 ## Introducción
 
@@ -40,7 +50,7 @@ Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.r
 2. **Haz Tus Cambios**: Agrega o modifica archivos en el repositorio.
 3. **Añade los Cambios al Área de Staging**: Una vez que hayas hecho tus cambios, agrégales al área de staging:
     ```powershell
-    git add .
+    git add _posts/archivo-que-has-editado.md
     ```
 4. **Haz un Commit de Tus Cambios**: Comenta tus cambios con un mensaje descriptivo:
     ```powershell
@@ -52,7 +62,7 @@ Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.r
     ```
 6. **Crea un Pull Request**: Ve al repositorio original y verás un aviso para crear un pull request desde tu nueva rama. Sigue las instrucciones para abrir un pull request.
 
-### 🟠 Nombrar Nuevos Archivos
+### Crear Nuevos Archivos
 
 Cuando crees nuevos archivos, usa la siguiente convención de nombres para incluir la fecha y un título descriptivo:
 ```plaintext

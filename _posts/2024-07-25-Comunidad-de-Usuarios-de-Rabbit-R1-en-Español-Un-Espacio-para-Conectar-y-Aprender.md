@@ -2,32 +2,30 @@
 tags: ["Comunidad y Contribuciones"]
 ---
 
-Autor: [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
+Autoría original (2024): [<img src="https://sea2.discourse-cdn.com/flex002/user_avatar/community.rabbit.tech/afaces/48/2649_2.png" alt="Afaces" width="16" height="16">](https://community.rabbit.tech/u/afaces) [Afaces](https://community.rabbit.tech/u/afaces)
 
-La comunidad de usuarios de Rabbit R1 en español ha creado un foro y una página web dedicados a compartir conocimientos, experiencias y recursos sobre este innovador dispositivo. 
-La plataforma, alojada en [El Tecnologuía](https://eltecnologuia.com/foro-rabbit-r1/), es un punto de encuentro fantástico para entusiastas y usuarios de Rabbit R1 que deseen aprender más sobre sus posibilidades y funciones.
+*Revisión editorial: 15 de diciembre de 2026, elaborada con asistencia de ChatGPT. Se conserva la autoría de la publicación original.*
 
-#### El Foro: Un Espacio de Colaboración
+La comunidad hispanohablante comparte conocimientos, experiencias y recursos sobre Rabbit R1. MiRabbitOSr1 es una iniciativa comunitaria no oficial, independiente de Rabbit Inc.
 
-El foro de la comunidad, accesible en [El Tecnologuía](https://eltecnologuia.com/foro-rabbit-r1/), es un espacio donde los usuarios pueden:
+#### 🟠 El foro: un espacio de colaboración
+El [foro Rabbit Community](https://forum.rabbitcommunity.tech/) cuenta con el hilo [R1 en España](https://forum.rabbitcommunity.tech/t/r1-en-espana/9110), un lugar para consultas y experiencias en español. Los anuncios del equipo y las notas de versiones ayudan a distinguir novedades oficiales de experimentos de usuarios.
 
-- **Compartir Experiencias**: Los miembros comparten sus experiencias y descubrimientos sobre el uso de Rabbit R1, trucos y soluciones a problemas comunes.
-- **Proyectos y Casos de Uso**: La comunidad también destaca proyectos innovadores y casos de uso.
+#### 🟠 Artículos y recursos de utilidad
+Esta web conserva las guías de 2024 y revisa su contenido para incorporar OS3. Puedes proponer cambios en el repositorio mediante Issues y pull requests.
 
-#### Artículos y Recursos de Utilidad
+#### 🟠 Recursos comunitarios históricos
+En julio de 2024 recomendamos el foro de El Tecnologuía y su [Telegram](https://t.me/rabbitr1esp). El enlace del foro devuelve HTTP 410 en la comprobación del 15 de diciembre de 2026 y se ha retirado. El canal de Telegram se conserva como referencia histórica, sin confirmar su actividad actual. Para consultas nuevas, utiliza el foro Rabbit Community.
 
-Además del foro, la página web de la comunidad ofrece una colección de artículos de gran utilidad, cubriendo varios temas relacionados con Rabbit R1.
+#### 🟠 Un espacio para todos
+Al pedir ayuda, indica versión, país, modo del r1, pasos y resultado esperado. No publiques números de serie, claves API, contraseñas ni datos privados. Para incidencias de cuenta, compra o garantía, utiliza el soporte oficial, no el foro público.
 
-#### Un Espacio para Todos
+¡No olvides saludar!
 
-La comunidad de Rabbit R1 en español está abierta a todos los usuarios, desde expertos hasta principiantes. 
-Ya sea que estés buscando aprender más, resolver un problema o simplemente conectar con otros usuarios apasionados, el foro es el lugar ideal para ti.
+## 🟠 Fuentes y referencias
 
-Para unirte a la comunidad o explorar los recursos disponibles, visita [El Tecnologuía - Foro Rabbit R1](https://eltecnologuia.com/foro-rabbit-r1/).
-
-Enlace al canal de Telegram de [El Tecnologuía](https://t.me/rabbitr1esp): [https://t.me/rabbitr1esp](https://t.me/rabbitr1esp)
-
-También puedes visitar el foro oficial de Rabbit en el siguiente enlace *(Inglés)*: [Rabbit Community](https://community.rabbit.tech).
-
-¡No olvides saludar! 😁
-¡Te esperamos! 
+- [Foro comunitario](https://forum.rabbitcommunity.tech/)
+- [R1 en España](https://forum.rabbitcommunity.tech/t/r1-en-espana/9110)
+- [Anuncios del equipo](https://forum.rabbitcommunity.tech/c/from-the-team/11)
+- [Soporte](https://www.rabbit.tech/support)
+- [Repositorio](https://github.com/MiRabbitOSr1/MiRabbitOSr1.github.io)

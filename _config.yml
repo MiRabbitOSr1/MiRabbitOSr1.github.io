@@ -19,7 +19,8 @@ email: "mirabbitosr1@gmail.com"
 description: >- # this means to ignore newlines until "baseurl:"
   Comunidad en Español
 #baseurl: "" # the subpath of your site, e.g. /blog
-#url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://mirabbitosr1.github.io"
+lang: es
 github_username:  MiRabbitOSr1
 
 repository: "MiRabbitOSr1/MiRabbitOSr1.github.io"
@@ -57,4 +58,5 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - node_modules
-  - update_boostrap.sh
+  - update_bootstrap.sh
+  - vendor
